@@ -88,3 +88,5 @@ The six sites use 80% of the viewport for desktop content panels and footers. At
 Chakra Petch Bold (Fontsource 5.3.1) is used for headings, navigation and buttons. Space Grotesk Variable (Fontsource 5.3.1) is used for body text. The background retains the geometric texture and LimeK watermark. Circuit pulses respect reduced motion and can be paused in the footer.
 
 Wait for Krish to approve the rendered changes before capturing any landing pages. The planned captures use a 2560 × 1440 browser viewport at 1× scale. Refresh the linked site previews in the main portfolio and Server Uses only after that review.
+
+The bottom-right K uses the original LimeK asset and three outline paths in one 510 × 510 SVG. The green pulse follows each stroke in turn. The footer motion control pauses both the K and the circuit traces. Reduced motion keeps the watermark static.

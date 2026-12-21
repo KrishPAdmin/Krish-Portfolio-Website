@@ -63,17 +63,45 @@ body::before {
   pointer-events: none;
 }
 
-body::after {
-  content: "";
+/* Share the original watermark's coordinate system with its moving outline. */
+.k-signal {
   position: fixed;
-  inset: 0;
+  right: 4%;
+  bottom: 6%;
+  transform: translate(4%, 6%);
+  width: clamp(180px, 22vw, 360px);
+  height: auto;
   z-index: -1;
-  background-image: url("../pics/LimeK.png");
-  background-repeat: no-repeat;
-  background-position: right 4% bottom 6%;
-  background-size: clamp(180px, 22vw, 360px);
-  opacity: 0.08;
   pointer-events: none;
+}
+.k-signal g { display: none }
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  .k-signal g {
+    display: inline;
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    opacity: .58;
+    filter: drop-shadow(0 0 5px var(--accent));
+  }
+  /* Stagger the three separate strokes so the pulse travels across the K. */
+  .k-signal path {
+    stroke-dasharray: 62 2118;
+    animation: trace-k 14.5s linear infinite;
+  }
+  .k-signal path:nth-child(1) { animation-delay: -6s }
+  .k-signal path:nth-child(2) { animation-delay: -2.52s }
+  .k-signal path:nth-child(3) { animation-delay: -9.88s }
+  .circuit.paused + .k-signal path { animation-play-state: paused }
+}
+@keyframes trace-k {
+  from { stroke-dashoffset: 62 }
+  to { stroke-dashoffset: -2118 }
+}
+@media (max-width: 56.25em) {
+  .k-signal g { opacity: .36 }
 }
 
 a { text-decoration: none; color: inherit; }
