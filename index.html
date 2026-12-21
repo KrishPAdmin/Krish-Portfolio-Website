@@ -373,17 +373,21 @@
             <article id="discord-bot" class="projects__row glass-panel">
               <div class="bot-demo" role="group" aria-label="Sample Discord conversations">
                 <div class="bot-heading">
-                  <img src="./pics/Icon-Discord.png" width="24" height="24" alt="" />
-                  <strong>KrishAdmin HQ</strong>
-                  <span>Example</span>
+                  <img class="bot-profile" src="./pics/KrishAdmin-HQ-LLM-Discord-Profile.png" width="211" height="42" alt="KrishAdmin-HQ-LLM Discord profile" loading="lazy" />
+                  <span><img src="./pics/Icon-Discord.png" width="18" height="18" alt="" /> Sample chat</span>
                 </div>
                 <div class="bot-examples" role="group" aria-label="Choose a conversation">
-                  <button type="button" aria-pressed="true">Lab health</button>
+                  <button type="button" aria-pressed="true">Meet HQ</button>
+                  <button type="button" aria-pressed="false">Lab health</button>
                   <button type="button" aria-pressed="false">Backups</button>
                   <button type="button" aria-pressed="false">Code review</button>
                 </div>
                 <div class="bot-messages" aria-live="polite">
                   <div>
+                    <p><strong>Krish</strong>What can I ask you about?</p>
+                    <p><strong>HQ Bot</strong>Ask me what changed in the lab, check when a backup finished or attach a script for a code review.</p>
+                  </div>
+                  <div hidden>
                     <p><strong>Krish</strong>What changed in the lab overnight?</p>
                     <p><strong>HQ Bot</strong>One service restarted twice. It’s responding again, but its logs show a timeout before each restart.</p>
                   </div>
@@ -400,7 +404,7 @@
               <div>
                 <p class="projects__meta">Local AI <span>· Home lab</span></p>
                 <h3>KrishAdmin HQ Discord bot</h3>
-                <p class="project-description">I built a Discord bot so I can ask what changed in my home lab without opening several dashboards. It uses local AI to summarize service alerts and backup reports. I can also attach a script and ask a specialist agent to review it.</p>
+                <p class="project-description">I built KrishAdmin HQ to bring my home lab into Discord. When a service restarts overnight, I can ask what happened and get a summary of the alerts. Local AI handles the conversation and routes tasks like code review to a specialist agent.</p>
                 <a class="btn btn--med btn--theme" href="#server-infrastructure">Explore the stack <span aria-hidden="true">↑</span></a>
               </div>
             </article>

@@ -25,8 +25,8 @@ Updated December 21, 2026. The current preview is on `development` and awaits Kr
 
 - Use TMU throughout the site. The timeline records a June 2026 Computer Engineering graduation and the transition from a PEY co-op to full-time work on the same AMD team, with increased responsibility for automation and debugging.
 - Server Infrastructure includes local AI inference, Open WebUI, Hermes, MCP, Paperclip and Discord integration. Keep public descriptions at the software level. Omit private infrastructure details.
-- The first project, `#discord-bot`, shows three illustrative conversations. They are written examples with no connection to Discord, live lab data or private endpoints. “Explore the stack” opens the Server Infrastructure dropdown.
-- Test all three examples, the dropdown link and the six project image dialogs.
+- The first project, `#discord-bot`, shows four illustrative conversations (Meet HQ, Lab health, Backups and Code review). The supplied image in `pics/KrishAdmin-HQ-LLM-Discord-Profile.png` shows the bot identity at its original 211 × 42 resolution. Its status indicator is part of the image. They are written examples with no connection to Discord, live lab data or private endpoints. “Explore the stack” opens the Server Infrastructure dropdown.
+- Test all four examples, the dropdown link and the six project image dialogs.
 
 ## File map
 
