@@ -51,13 +51,20 @@ matchMedia('(max-width: 64em)').addEventListener('change', () => menu.close());
 
 const targets = Array.from(sections.querySelectorAll('a'), link => document.querySelector(link.hash));
 const shortcuts = document.querySelectorAll('.sections a');
+const headerSections = document.querySelectorAll('.header__link[href^="#"]');
 let currentSection;
 function highlightSection() {
   const atEnd = window.scrollY >= scrollDistance() - 2;
   const active = atEnd ? targets.at(-1) :
-    targets.filter(section => section.getBoundingClientRect().top <= innerHeight * .38).at(-1);
+    targets.filter(section => section.getBoundingClientRect().top <= Math.max(110, innerHeight * .38)).at(-1);
   if (currentSection === active) return;
   currentSection = active;
+  // The GitHub feed and the project gallery share the Projects navigation link.
+  const heading = ['github-projects', 'contact'].includes(active?.id) ? 'projects' : active?.id;
+  for (const link of headerSections) {
+    if (link.hash === '#' + heading) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  }
   for (const link of shortcuts) {
     if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
     else link.removeAttribute('aria-current');
@@ -87,3 +94,21 @@ if (location.hash === '#about-2') {
   document.querySelector('#about').scrollIntoView({behavior: 'instant'});
 }
 updateRail();
+
+const motionButton = document.querySelector('.motion-control');
+const circuit = document.querySelector('.circuit');
+function setMotionPaused(paused) {
+  circuit.classList.toggle('paused', paused);
+  motionButton.textContent = paused ? 'Resume background' : 'Pause background';
+}
+try {
+  setMotionPaused(localStorage.getItem('background-paused') === 'true');
+} catch { /* Storage is optional. */ }
+motionButton.hidden = false;
+motionButton.addEventListener('click', () => {
+  const paused = !circuit.classList.contains('paused');
+  setMotionPaused(paused);
+  try {
+    localStorage.setItem('background-paused', String(paused));
+  } catch { /* Keep the preference for this page only. */ }
+});

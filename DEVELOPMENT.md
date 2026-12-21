@@ -13,7 +13,7 @@ Updated December 21, 2026. The current preview is on `development` and awaits Kr
 
 | Area | Implementation |
 | --- | --- |
-| Typography | Manrope is hosted locally with its license in `fonts/LICENSE`. |
+| Typography | Chakra Petch and Space Grotesk are served locally with their licenses in `fonts/`. |
 | About me | Krish selected the second design. The merged section pairs the first option’s photo, name and AMD role with the second option’s timeline and dropdowns. Six groups contain 63 entries including awards. The previous `#about-2` link goes to `#about`. |
 | Scrollbar | A floating green handle shows progress on desktop. Hover or focus to reveal shortcuts. Click for an instant jump. Tab reaches the links and Escape dismisses them. Touch devices retain native scrolling. |
 | Mobile menu | A hamburger opens a modal with the active section highlighted. Co-op, Notes, Servers and Contact lead to the existing sites. Close with the button, Escape or the backdrop. |
@@ -82,3 +82,9 @@ Open [the local preview](http://127.0.0.1:8000/). Stop it with Ctrl+C. The VM pr
 ## Shared layout
 
 The six sites use 80% of the viewport for desktop content panels and footers. At 1024 CSS pixels and below they use 92%. Adjust `--content-width` in `css/base.css` consistently across sites. The desktop header highlights the current site and the compact header shows its name beneath Krish Patel.
+
+## Visual trial
+
+Chakra Petch Bold (Fontsource 5.3.1) is used for headings, navigation and buttons. Space Grotesk Variable (Fontsource 5.3.1) is used for body text. The background retains the geometric texture and LimeK watermark. Circuit pulses respect reduced motion and can be paused in the footer.
+
+Wait for Krish to approve the rendered changes before capturing any landing pages. The planned captures use a 2560 × 1440 browser viewport at 1× scale. Refresh the linked site previews in the main portfolio and Server Uses only after that review.
