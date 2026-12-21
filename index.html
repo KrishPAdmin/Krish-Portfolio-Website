@@ -4,1428 +4,202 @@
     <meta name="google-site-verification" content="Ins5oDxeE3Eis7ehSoGjG_NsK9qtZJYJtkwU1JOhkPM" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <title>Krish Patel</title>
-    <meta name="description" content="Krish Patel's Portfolio" />
-
-    <link rel="icon" href="./pics/LimeK.png" type="image/png" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;900&display=swap"
-      rel="stylesheet"
-    />
+    <title>Krish Patel | Virtualization Validation Engineer</title>
+    <meta name="description" content="Krish Patel’s engineering portfolio. GPU virtualization at AMD, home lab infrastructure, robotics and software projects." />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="site.js" defer></script>
   </head>
-
-  <body>
-    <a class="skip-link" href="#home">Skip to content</a>
-
-    <header class="header">
-      <div class="header__content">
-        <a class="header__logo-container" href="https://krishadmin.com" aria-label="Home">
-          <div class="header__logo-img-cont">
-            <img
-              src="./pics/Krish_Patel_Face.jpg"
-              alt="Krish Patel"
-              class="header__logo-img"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-          <span class="header__logo-sub">Krish Patel</span>
-        </a>
-
-        <div class="header__main">
-          <ul class="header__links">
-            <li class="header__link-wrapper">
-              <a href="https://krishadmin.com" class="header__link">Home</a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="https://co-op.krishadmin.com" class="header__link" rel="noopener noreferrer">Co-op</a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="https://notes.krishadmin.com" class="header__link" rel="noopener noreferrer">Notes</a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="https://server.krishadmin.com" class="header__link" rel="noopener noreferrer">Servers</a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="https://krishadmin.com/#projects" class="header__link">Projects</a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="https://contact.krishadmin.com" class="header__link" rel="noopener noreferrer">Contact</a>
-            </li>
-          </ul>
-
-          <button
-            class="header__main-ham-menu-cont"
-            type="button"
-            aria-label="Open menu"
-            aria-expanded="false"
-            aria-controls="mobileMenu"
-          >
-            <span class="nav-icon" aria-hidden="true">
-              <span></span><span></span><span></span>
-            </span>
-          </button>
-        </div>
+  <body id="home">
+    <a class="skip" href="#intro">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="logo" href="#home" aria-label="Krish Patel home">KP<span>.</span></a>
+        <button aria-controls="nav" aria-expanded="false">Menu</button>
+        <nav id="nav" aria-label="Main">
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="https://co-op.krishadmin.com">Co-op</a>
+          <a href="https://notes.krishadmin.com">Notes</a>
+          <a href="https://server.krishadmin.com">Servers</a>
+        </nav>
+        <a class="btn dark" href="https://contact.krishadmin.com">Contact <i>↗</i></a>
       </div>
-
-      <nav class="header__sm-menu d-none" id="mobileMenu" hidden>
-        <div class="header__sm-menu-content">
-          <ul class="header__sm-menu-links">
-            <li class="header__sm-menu-link"><a href="https://krishadmin.com">Home</a></li>
-            <li class="header__sm-menu-link"><a href="https://co-op.krishadmin.com" rel="noopener noreferrer">Co-op</a></li>
-            <li class="header__sm-menu-link"><a href="https://notes.krishadmin.com" rel="noopener noreferrer">Notes</a></li>
-            <li class="header__sm-menu-link"><a href="https://server.krishadmin.com" rel="noopener noreferrer">Servers</a></li>
-            <li class="header__sm-menu-link"><a href="https://krishadmin.com/#projects">Projects</a></li>
-            <li class="header__sm-menu-link"><a href="https://contact.krishadmin.com" rel="noopener noreferrer">Contact</a></li>
-          </ul>
-        </div>
-      </nav>
     </header>
-
-    <aside class="site-socials" aria-label="Social links">
-      <a
-        href="https://www.linkedin.com/in/krishadmin"
-        class="site-socials__link"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="LinkedIn"
-      >
-        <img src="./pics/Icon-LinkedIn.png" alt="" class="site-socials__icon" loading="lazy" decoding="async" />
-      </a>
-
-      <a
-        href="https://discord.com/users/290130274010923010"
-        class="site-socials__link"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Discord"
-      >
-        <img src="./pics/Icon-Discord.png" alt="" class="site-socials__icon" loading="lazy" decoding="async" />
-      </a>
-
-      <a
-        href="https://github.com/KrishPAdmin"
-        class="site-socials__link"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="GitHub"
-      >
-        <img src="./pics/Icon-Github.png" alt="" class="site-socials__icon" loading="lazy" decoding="async" />
-      </a>
-
-      <a
-        href="https://www.youtube.com/channel/UCPOpecefAO1ub4KB50wDmjg"
-        class="site-socials__link"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="YouTube"
-      >
-        <img src="./pics/Icon-Youtube.png" alt="" class="site-socials__icon" loading="lazy" decoding="async" />
-      </a>
-
-      <a
-        href="https://www.instagram.com/krish_admin/"
-        class="site-socials__link site-socials__link--last"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Instagram"
-      >
-        <img src="./pics/Icon-Instagram.png" alt="" class="site-socials__icon" loading="lazy" decoding="async" />
-      </a>
-    </aside>
-
-    <section id="home" class="home-hero">
-      <div class="home-hero__content">
-        <h1 class="heading-primary">Hey, My name is Krish</h1>
-
-        <div class="home-hero__info">
-          <p class="text-primary">
-            Virtualization Validation Engineer @ AMD <br />
-            Computer Engineering Graduate from Toronto Metropolitan University <br />
-            Prev Virtualization Validation PEY @ AMD
-          </p>
+    <main class="wrap">
+      <section id="intro">
+        <div>
+          <div class="label">Computer Engineer</div>
+          <h1>Krish Patel<span>.</span></h1>
+          <p class="role">Virtualization Validation Engineer at <strong>AMD</strong></p>
+          <p class="bio">I test GPU virtualization on Linux, automate debugging with Python and Bash, and run a home lab on Ryzen servers.</p>
+          <div class="actions">
+            <a class="btn" href="#projects">View projects <i>↓</i></a>
+            <a class="btn outline" href="https://server.krishadmin.com">My servers <i>↗</i></a>
+          </div>
+          <div class="social">
+            <a href="https://github.com/KrishPAdmin"><img src="./pics/Icon-Github.png" width="22" height="22" alt="GitHub" /></a>
+            <a href="https://www.linkedin.com/in/krishadmin"><img src="./pics/Icon-LinkedIn.png" width="22" height="22" alt="LinkedIn" /></a>
+            <a href="https://www.youtube.com/channel/UCPOpecefAO1ub4KB50wDmjg"><img src="./pics/Icon-Youtube.png" width="22" height="22" alt="YouTube" /></a>
+            <a href="https://www.instagram.com/krish_admin/"><img src="./pics/Icon-Instagram.png" width="22" height="22" alt="Instagram" /></a>
+            <a href="https://discord.com/users/290130274010923010"><img src="./pics/Icon-Discord.png" width="22" height="22" alt="Discord" /></a>
+          </div>
         </div>
-
-        <div class="home-hero__cta">
-          <a
-            href="https://server.krishadmin.com"
-            class="btn btn--bg"
-            style="background-color: #20fd14; color: black;"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Check out my Servers
+        <div class="portrait">
+          <img src="pics/Krish_Patel_Face.jpg" alt="Krish Patel" width="390" height="390" />
+          <svg class="terminal" viewBox="0 0 80 80" aria-hidden="true">
+            <rect width="80" height="80" rx="17" fill="currentColor"/>
+            <path d="M19 25l15 15-15 15M41 55h20" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </section>
+      <section id="projects">
+        <div class="heading">
+          <h2>Selected projects<span>.</span></h2>
+          <a href="#github-projects">Latest on GitHub <i>↓</i></a>
+        </div>
+        <div class="grid">
+          <a href="https://devpost.com/software/rasp-debuggers">
+            <img loading="lazy" src="pics/MakeUoft_Group_Photo.png" alt="MakeUofT team" />
+            <small>MakeUofT · 2024</small>
+            <h3>Wearable transcription <i>↗</i></h3>
+            <p>Our team built a wearable camera with AI transcription to help people follow conversations and recall details.</p>
+          </a>
+          <a href="https://tmav.ca">
+            <img loading="lazy" src="pics/TMAV-Alma-2023-Group-Pic.png" alt="Toronto Metropolitan Aerial Vehicles team" />
+            <small>AEAC · 2023</small>
+            <h3>Autonomous flight <i>↗</i></h3>
+            <p>We built a drone to complete a series of tasks autonomously. After the competition, I became TMAV’s communications lead.</p>
+          </a>
+          <a href="https://server.krishadmin.com">
+            <img loading="lazy" src="pics/Server-Portfolio-UI.png" alt="Server dashboard" />
+            <small>Infrastructure · 2021–present</small>
+            <h3>Home lab <i>↗</i></h3>
+            <p>I started with a Dell tower, a Synology NAS and a repurposed laptop. Today I use the lab to test services, networking and backups.</p>
+          </a>
+          <a href="https://notes.krishadmin.com">
+            <img loading="lazy" src="pics/Notes-Website-UI.png" alt="Notes site" />
+            <small>Education · 2022</small>
+            <h3>Engineering notes <i>↗</i></h3>
+            <p>I built a site where computer engineering students can find course notes in one place.</p>
+          </a>
+          <a href="https://gooselator.krishadmin.com">
+            <img loading="lazy" src="pics/Gooselator-UI.png" alt="Gooselator interface" />
+            <small>Design competition · 2021</small>
+            <h3>Gooselator <i>↗</i></h3>
+            <p>Our four-person team took third place at the Ryerson Engineering Competition with a translation tool for English and Indigenous languages.</p>
+          </a>
+          <a href="https://github.com/KrishPAdmin/Krish-Portfolio-Website">
+            <img loading="lazy" src="pics/Portfolio-UI.png" alt="Earlier version of this website" />
+            <small>Web development</small>
+            <h3>Personal portfolio <i>↗</i></h3>
+            <p>Explore the HTML, CSS and JavaScript behind this site, including the live feed of my public repositories.</p>
           </a>
         </div>
-      </div>
-
-      <div class="home-hero__mouse-scroll-cont" aria-hidden="true">
-        <div class="mouse"></div>
-      </div>
-    </section>
-
-    <section id="about" class="about sec-pad">
-      <div class="main-container">
-        <div class="glass-panel about__panel">
-          <h2 class="heading heading-sec heading-sec__mb-med">
-            <span class="heading-sec__mainAbout">About Me</span>
-            <span class="heading-sec__sub">
-              I am a Computer Engineering student, but that is not all that I am!
-            </span>
-          </h2>
-
-          <div class="about__content">
-            <div class="about__content-main">
-              <h3 class="about__content-title">Get to know me!</h3>
-              <div class="about__content-details">
-                <p class="about__content-details-para">
-                  Hey, it’s <strong>Krish Patel</strong>. I am a <strong>Computer Engineering student</strong> at Toronto Metropolitan University and a <strong>DCGPU Virtualization Validation Co-op at AMD</strong>. I focus on building reliable systems through hands-on validation and automation in <strong>Python</strong> and <strong>Bash</strong> on <strong>Linux</strong>. My work includes crafting repeatable test flows, performing kernel and driver level checks, parsing registers and logs for fast triage, and documenting clear runbooks that help teams move from bug to fix with less friction.
-                  <br /><br />
-                  My project portfolio spans personal endeavors, collaborative initiatives within <strong>school engineering teams</strong> such as TMAV, and participation in engineering competitions. Through these experiences I have learned to scope problems, prototype quickly, communicate tradeoffs, and ship results that stand up under constraint.
-                  <br /><br />
-                  Outside of academics, I run a growing home lab centered on <strong>Ryzen powered servers</strong>. I design, build, and tune my stack, containerize services, and keep a strong focus on observability, backup, and automation. You can see snapshots of builds and notes at
-                  <a class="about-link about-link--sig" href="https://server.krishadmin.com" rel="noopener noreferrer">server.krishadmin.com</a>.
-                  <br /><br />
-                  My hobbies include exploring new operating systems, deploying Docker containers, and always looking for ways to optimize performance and reliability.
-                </p>
-              </div>
-
-              <a
-                href="https://contact.krishadmin.com"
-                class="btn btn--med btn--theme dynamicBgClr about__contact-btn"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Contact Me
-              </a>
-
-              <div class="about__awards">
-                <h3 class="about__content-title">My Awards</h3>
-                <div class="skills">
-                  <div class="skills__skill"><a class="about-link" href="https://github.com/KrishPAdmin/MEC-2025-Sr-Design-Parking-Garage" target="_blank" rel="noopener noreferrer">1st place at Metropolitian Engineering Competition - 2025</a></div>
-                  <div class="skills__skill">2nd place at Metropolitian Engineering Competition - 2023</div>
-                  <div class="skills__skill">4th place at AEAC - Aerial Evolution Association of Canada 2023</div>
-                  <div class="skills__skill"><a class="about-link" href="https://www.oec-cio.ca" target="_blank" rel="noopener noreferrer">4th place at Ontario Engineering Competition - 2023</a></div>
-                  <div class="skills__skill">1st place at Metropolitian Engineering Competition - 2022</div>
-                  <div class="skills__skill">3rd place at Ryerson Engineering Competition - 2021</div>
-                  <div class="skills__skill">Excellence in IB HL Business</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="about__content-skills">
-              <h3 class="about__content-title">My Skills</h3>
-
-              <div class="skills-groups">
-                <div class="skills-group">
-                  <h4 class="skills-group__title">Highlights</h4>
-                  <div class="skills">
-                    <div class="skills__skill"><a class="about-link" href="https://tutor.krishadmin.com" rel="noopener noreferrer">Tutoring</a></div>
-                    <div class="skills__skill"><a class="about-link" href="https://github.com/KrishPAdmin" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-                    <div class="skills__skill"><a class="about-link" href="https://www.youtube.com/channel/UCPOpecefAO1ub4KB50wDmjg" target="_blank" rel="noopener noreferrer">YouTube</a></div>
-                    <div class="skills__skill"><a class="about-link" href="https://server.krishadmin.com" rel="noopener noreferrer">Server Setup + Administration</a></div>
-                    <div class="skills__skill">First-Aid</div>
-                    <div class="skills__skill">Cisco Certified Network Associate Course <strong>(CCNA)</strong></div>
-                  </div>
-                </div>
-
-                <div class="skills-group">
-                  <h4 class="skills-group__title">Scripting and Programming</h4>
-                  <div class="skills">
-                    <div class="skills__skill">Python</div>
-                    <div class="skills__skill">Bash</div>
-                    <div class="skills__skill">SQL</div>
-                    <div class="skills__skill">MATLAB</div>
-                    <div class="skills__skill">YAML</div>
-                    <div class="skills__skill">Ansible</div>
-                    <div class="skills__skill">Java</div>
-                    <div class="skills__skill">C/C++</div>
-                    <div class="skills__skill">HTML/CSS</div>
-                    <div class="skills__skill">PHP</div>
-                  </div>
-                </div>
-
-                <div class="skills-group">
-                  <h4 class="skills-group__title">Networking</h4>
-                  <div class="skills">
-                    <div class="skills__skill">DHCP</div>
-                    <div class="skills__skill">VLANs</div>
-                    <div class="skills__skill">Subnets</div>
-                    <div class="skills__skill">UniFi/Cisco Routing & Switching</div>
-                    <div class="skills__skill">Port Mapping</div>
-                    <div class="skills__skill">Firewall Configuration</div>
-                    <div class="skills__skill">Cloudflare Tunnels</div>
-                    <div class="skills__skill">WireGuard</div>
-                    <div class="skills__skill">Twingate</div>
-                    <div class="skills__skill">Docker Networks</div>
-                  </div>
-                </div>
-
-                <div class="skills-group">
-                  <h4 class="skills-group__title">Server Infrastructure</h4>
-                  <div class="skills">
-                    <div class="skills__skill">Clusters (Proxmox)</div>
-                    <div class="skills__skill">Docker Swarm</div>
-                    <div class="skills__skill">Kubernetes</div>
-                    <div class="skills__skill">GitLab</div>
-                    <div class="skills__skill">Nginx Proxy Manager</div>
-                    <div class="skills__skill">n8n</div>
-                    <div class="skills__skill">Kernel Debug</div>
-                    <div class="skills__skill">GIM/ROCm Drivers</div>
-                    <div class="skills__skill">HTTP Servers (Apache, IIS)</div>
-                    <div class="skills__skill">Portainer</div>
-                    <div class="skills__skill">Virt-Manager</div>
-                    <div class="skills__skill">NFS</div>
-                    <div class="skills__skill">BMCs</div>
-                    <div class="skills__skill">IFWI</div>
-                  </div>
-                </div>
-
-                <div class="skills-group">
-                  <h4 class="skills-group__title">Hardware and Operating Systems</h4>
-                  <div class="skills">
-                    <div class="skills__skill">Building Computers/Servers & Network Solutions</div>
-                    <div class="skills__skill">PiKVM</div>
-                    <div class="skills__skill">Oscilloscope</div>
-                    <div class="skills__skill">Function Generator</div>
-                    <div class="skills__skill">Ubuntu</div>
-                    <div class="skills__skill">Windows Server/Hyper-V</div>
-                    <div class="skills__skill">CentOS</div>
-                    <div class="skills__skill">Proxmox</div>
-                    <div class="skills__skill">Synology</div>
-                    <div class="skills__skill">Alibaba Cloud Linux</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
+      </section>
+      <section id="about">
+        <div>
+          <h2>About me<span>.</span></h2>
+          <p>I graduated in computer engineering from Toronto Metropolitan University. I joined AMD as a PEY co-op student working on data center GPU virtualization and now work there as a validation engineer.</p>
+          <p>When a test fails, I look at kernel and driver logs, check registers and write scripts to reproduce the issue. I document what I learn so the next person has a starting point.</p>
+          <a class="link" href="https://co-op.krishadmin.com">My co-op experience <i>↗</i></a>
         </div>
-      </div>
-    </section>
-
-    <section id="github-projects" class="github-strip">
-      <div class="main-container">
-        <div class="glass-panel github-strip__panel">
-          <h2 class="heading heading-sec github-strip__heading">
-            <span class="heading-sec__main">Latest on GitHub</span>
-            <span class="heading-sec__sub">A quick scroll through my most recently updated repositories.</span>
-          </h2>
-
-          <div class="github-strip__controls" aria-label="GitHub project scroller controls">
-            <button class="github-strip__btn" type="button" aria-label="Scroll left" data-github-scroll="left">‹</button>
-
-            <div class="github-strip__scroller" id="githubScroller" tabindex="0" aria-label="GitHub repositories">
-              <div class="github-strip__list" id="githubRepoList" role="list">
-                <a class="github-card github-card--skeleton" href="#" aria-hidden="true" tabindex="-1"></a>
-                <a class="github-card github-card--skeleton" href="#" aria-hidden="true" tabindex="-1"></a>
-                <a class="github-card github-card--skeleton" href="#" aria-hidden="true" tabindex="-1"></a>
-                <a class="github-card github-card--skeleton" href="#" aria-hidden="true" tabindex="-1"></a>
-                <a class="github-card github-card--skeleton" href="#" aria-hidden="true" tabindex="-1"></a>
-                <a class="github-card github-card--skeleton" href="#" aria-hidden="true" tabindex="-1"></a>
-              </div>
-            </div>
-
-            <button class="github-strip__btn" type="button" aria-label="Scroll right" data-github-scroll="right">›</button>
-          </div>
-
-          <div class="github-strip__footer">
-            <a class="about-link" href="https://github.com/KrishPAdmin" target="_blank" rel="noopener noreferrer">
-              View all repositories on GitHub
-            </a>
-          </div>
+        <div>
+          <details><summary>Awards</summary>
+            <ul>
+              <li><a href="https://github.com/KrishPAdmin/MEC-2025-Sr-Design-Parking-Garage" target="_blank" rel="noopener noreferrer">1st place at Metropolitan Engineering Competition - 2025</a></li>
+              <li>2nd place at Metropolitan Engineering Competition - 2023</li>
+              <li>4th place at AEAC - Aerial Evolution Association of Canada 2023</li>
+              <li><a href="https://www.oec-cio.ca" target="_blank" rel="noopener noreferrer">4th place at Ontario Engineering Competition - 2023</a></li>
+              <li>1st place at Metropolitan Engineering Competition - 2022</li>
+              <li>3rd place at Ryerson Engineering Competition - 2021</li>
+              <li>Excellence in IB HL Business</li>
+            </ul>
+          </details>
+          <details><summary>Highlights</summary>
+            <ul>
+              <li><a href="https://tutor.krishadmin.com" rel="noopener noreferrer">Tutoring</a></li>
+              <li><a href="https://github.com/KrishPAdmin" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+              <li><a href="https://www.youtube.com/channel/UCPOpecefAO1ub4KB50wDmjg" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+              <li><a href="https://server.krishadmin.com" rel="noopener noreferrer">Server Setup + Administration</a></li>
+              <li>First-Aid</li>
+              <li>Cisco Certified Network Associate Course <strong>(CCNA)</strong></li>
+            </ul>
+          </details>
+          <details><summary>Scripting and Programming</summary>
+            <ul>
+              <li>Python</li>
+              <li>Bash</li>
+              <li>SQL</li>
+              <li>MATLAB</li>
+              <li>YAML</li>
+              <li>Ansible</li>
+              <li>Java</li>
+              <li>C/C++</li>
+              <li>HTML/CSS</li>
+              <li>PHP</li>
+            </ul>
+          </details>
+          <details><summary>Networking</summary>
+            <ul>
+              <li>DHCP</li>
+              <li>VLANs</li>
+              <li>Subnets</li>
+              <li>UniFi/Cisco Routing & Switching</li>
+              <li>Port Mapping</li>
+              <li>Firewall Configuration</li>
+              <li>Cloudflare Tunnels</li>
+              <li>WireGuard</li>
+              <li>Twingate</li>
+              <li>Docker Networks</li>
+            </ul>
+          </details>
+          <details><summary>Server Infrastructure</summary>
+            <ul>
+              <li>Clusters (Proxmox)</li>
+              <li>Docker Swarm</li>
+              <li>Kubernetes</li>
+              <li>GitLab</li>
+              <li>Nginx Proxy Manager</li>
+              <li>n8n</li>
+              <li>Kernel Debug</li>
+              <li>GIM/ROCm Drivers</li>
+              <li>HTTP Servers (Apache, IIS)</li>
+              <li>Portainer</li>
+              <li>Virt-Manager</li>
+              <li>NFS</li>
+              <li>BMCs</li>
+              <li>IFWI</li>
+            </ul>
+          </details>
+          <details><summary>Hardware and Operating Systems</summary>
+            <ul>
+              <li>Building Computers/Servers & Network Solutions</li>
+              <li>PiKVM</li>
+              <li>Oscilloscope</li>
+              <li>Function Generator</li>
+              <li>Ubuntu</li>
+              <li>Windows Server/Hyper-V</li>
+              <li>CentOS</li>
+              <li>Proxmox</li>
+              <li>Synology</li>
+              <li>Alibaba Cloud Linux</li>
+            </ul>
+          </details>
         </div>
-      </div>
-    </section>
-
-    <section id="projects" class="projects sec-pad">
-      <div class="main-container">
-        <h2 class="heading heading-sec heading-sec__mb-bg">
-          <span class="heading-sec__main">My Projects</span>
-          <span class="heading-sec__sub">
-            Here you will see a few of my personal and competitive projects I have completed:
-          </span>
-        </h2>
-
-        <div class="projects__content">
-          <div class="projects__row">
-            <div class="projects__row-img-cont">
-              <img src="./pics/MakeUoft_Group_Photo.png" alt="MakeUofT Group Photo" class="projects__row-img" loading="lazy" decoding="async" />
-            </div>
-            <div class="projects__row-content">
-              <h3 class="projects__row-content-title">MakeUoft - 2024 - Robotics Competition</h3>
-              <p class="projects__meta">February 2024</p>
-              <p class="projects__row-content-desc">
-                At the MakeUofT2024 competition, our team from 3 diferent Universities introduced a revolutionary wearable tech device, designed to assist those with accessibility needs. Our device features a discreet camera and AI-powered transcription, enhancing communication and memory recall.
-              </p>
-              <a href="https://devpost.com/software/rasp-debuggers" class="btn btn--med btn--theme dynamicBgClr" target="_blank" rel="noopener noreferrer">About the Project</a>
-            </div>
-          </div>
-
-          <div class="projects__row">
-            <div class="projects__row-img-cont">
-              <img src="./pics/TMAV-Alma-2023-Group-Pic.png" alt="TMAV Group Pic" class="projects__row-img" loading="lazy" decoding="async" />
-            </div>
-            <div class="projects__row-content">
-              <h3 class="projects__row-content-title">TMAV - 2023 AEAC Competition</h3>
-              <p class="projects__meta">May 2023</p>
-              <p class="projects__row-content-desc">
-                In early May our design team (Toronto Metropolitian Aerial Vehicles) took part in the Aerial Evolution Association of Canada's national competition. We were tasked with creating a drone that could fly autonomously and complete set tasks provided to us in advance. After this Competition, I was promoted to the Communications Lead for the team.
-              </p>
-              <a href="https://tmav.ca" class="btn btn--med btn--theme dynamicBgClr" target="_blank" rel="noopener noreferrer">About TMAV</a>
-            </div>
-          </div>
-
-          <div class="projects__row">
-            <div class="projects__row-img-cont">
-              <img src="./pics/Server-Portfolio-UI.png" alt="Servers Screenshot" class="projects__row-img" loading="lazy" decoding="async" />
-            </div>
-            <div class="projects__row-content">
-              <h3 class="projects__row-content-title">Servers</h3>
-              <p class="projects__meta">September 2021 - Present</p>
-              <p class="projects__row-content-desc">
-                To the left is the website that I use to access my Servers at home. This setup consists of three products: a Dell enterprise grade tower, a Synology DS220+ Server, and a Dell laptop turned into a server by switching the OS to Windows Server 2019.
-              </p>
-              <a href="https://server.krishadmin.com" class="btn btn--med btn--theme dynamicBgClr" rel="noopener noreferrer">About Servers</a>
-            </div>
-          </div>
-
-          <div class="projects__row">
-            <div class="projects__row-img-cont">
-              <img src="./pics/Notes-Website-UI.png" alt="Notes Page Screenshot" class="projects__row-img" loading="lazy" decoding="async" />
-            </div>
-            <div class="projects__row-content">
-              <h3 class="projects__row-content-title">School Notes</h3>
-              <p class="projects__meta">October 2022 - Present</p>
-              <p class="projects__row-content-desc">
-                This site that I have coded for the use of other students in computer engineering so they can access all of their notes in one place. This website is still being updated regularly as I progress through the years.
-              </p>
-              <a href="https://notes.krishadmin.com" class="btn btn--med btn--theme dynamicBgClr" rel="noopener noreferrer">Go to Notes</a>
-            </div>
-          </div>
-
-          <div class="projects__row">
-            <div class="projects__row-img-cont">
-              <img src="./pics/Gooselator-UI.png" alt="Gooselator Screenshot" class="projects__row-img" loading="lazy" decoding="async" />
-            </div>
-            <div class="projects__row-content">
-              <h3 class="projects__row-content-title">Gooselator</h3>
-              <p class="projects__row-content-desc">
-                This was my first competitive project done at the Ryerson Engineering Competition in 2021. Our task was to create a translator that would convert English to aboriginal languages and vice-versa. The four-man group split the work evenly and we each conquered our tasks, resulting in the third-place trophy.
-              </p>
-              <a href="https://gooselator.krishadmin.com" class="btn btn--med btn--theme dynamicBgClr" rel="noopener noreferrer">About Gooselator</a>
-            </div>
-          </div>
-
-          <div class="projects__row">
-            <div class="projects__row-img-cont">
-              <img src="./pics/Portfolio-UI.png" alt="Portfolio Screenshot" class="projects__row-img" loading="lazy" decoding="async" />
-            </div>
-            <div class="projects__row-content">
-              <h3 class="projects__row-content-title">Full Personal Website</h3>
-              <p class="projects__row-content-desc">Information to be added</p>
-              <a href="https://krishadmin.com" class="btn btn--med btn--theme dynamicBgClr" rel="noopener noreferrer">Go to Portfolio</a>
-            </div>
-          </div>
+      </section>
+      <section id="github-projects">
+        <div class="heading">
+          <h2>Latest on GitHub<span>.</span></h2>
+          <a href="https://github.com/KrishPAdmin?tab=repositories">All repositories <i>↗</i></a>
         </div>
-      </div>
-    </section>
-
-    <footer class="main-footer" aria-label="Footer">
-      <div class="glass-panel footer__panel">
-        <div class="main-footer__upper">
-          <div class="main-footer__row-1">
-            <div class="heading-sm">Social</div>
-            <div class="main-footer__social-cont">
-              <a href="https://www.linkedin.com/in/krishadmin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                <img src="./pics/Icon-LinkedIn.png" alt="" class="main-footer__icon" loading="lazy" decoding="async" />
-              </a>
-              <a href="https://github.com/KrishPAdmin" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                <img src="./pics/Icon-Github.png" alt="" class="main-footer__icon" loading="lazy" decoding="async" />
-              </a>
-              <a href="https://www.youtube.com/channel/UCPOpecefAO1ub4KB50wDmjg" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-                <img src="./pics/Icon-Youtube.png" alt="" class="main-footer__icon" loading="lazy" decoding="async" />
-              </a>
-              <a href="https://www.instagram.com/krish_admin/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                <img src="./pics/Icon-Instagram.png" alt="" class="main-footer__icon" loading="lazy" decoding="async" />
-              </a>
-              <a href="https://discord.com/users/290130274010923010" target="_blank" rel="noopener noreferrer" aria-label="Discord">
-                <img src="./pics/Icon-Discord.png" alt="" class="main-footer__icon" loading="lazy" decoding="async" />
-              </a>
-            </div>
-
-            <div class="footer-emails">
-              Discord: <a href="https://discord.com/users/290130274010923010" target="_blank" rel="noopener noreferrer">DM me here</a><br />
-              Email: <a href="mailto:krish@krishadmin.com">krish@krishadmin.com</a>
-            </div>
-          </div>
-
-          <div class="main-footer__row-2">
-            <div class="heading-sm">About</div>
-            <p class="main-footer__short-desc">
-              Hey, My name is Krish
-            </p>
-          </div>
-        </div>
-
-        <div class="main-footer__lower">
-          © <span id="yearNow"></span> Krish Patel. Built for <a href="https://krishadmin.com">www.krishadmin.com</a>
-        </div>
-      </div>
+        <div id="repos" class="grid" aria-live="polite"></div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a href="mailto:krish@krishadmin.com">krish@krishadmin.com</a>
+      <a href="#home">Back to top <i>↑</i></a>
     </footer>
-
-    <script>
-      (function () {
-        var btn = document.querySelector(".header__main-ham-menu-cont");
-        var menu = document.getElementById("mobileMenu");
-        var yearNow = document.getElementById("yearNow");
-
-        if (yearNow) yearNow.textContent = String(new Date().getFullYear());
-        if (!btn || !menu) return;
-
-        if (btn.dataset.kpHamBound === "1") return;
-        btn.dataset.kpHamBound = "1";
-
-        function setOpen(open) {
-          btn.setAttribute("aria-expanded", open ? "true" : "false");
-          btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-          menu.hidden = !open;
-          menu.classList.toggle("d-none", !open);
-          document.body.style.overflow = open ? "hidden" : "";
-        }
-
-        function toggle() {
-          var isOpen = btn.getAttribute("aria-expanded") === "true";
-          setOpen(!isOpen);
-        }
-
-        btn.addEventListener("click", function (e) {
-          e.preventDefault();
-          toggle();
-        });
-
-        btn.addEventListener("keydown", function (e) {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            toggle();
-          }
-          if (e.key === "Escape") setOpen(false);
-        });
-
-        menu.addEventListener("click", function (e) {
-          var a = e.target && e.target.closest ? e.target.closest("a") : null;
-          if (a) setOpen(false);
-        });
-
-        document.addEventListener("click", function (e) {
-          if (!menu.contains(e.target) && !btn.contains(e.target)) setOpen(false);
-        });
-
-        document.addEventListener("keydown", function (e) {
-          if (e.key === "Escape") setOpen(false);
-        });
-
-        window.addEventListener("resize", function () {
-          if (window.matchMedia && window.matchMedia("(min-width: 601px)").matches) setOpen(false);
-        });
-
-        setOpen(false);
-      })();
-
-      (function () {
-        var username = "KrishPAdmin";
-        var maxRepos = 10;
-        var cacheHours = 1;
-
-        var list = document.getElementById("githubRepoList");
-        var scroller = document.getElementById("githubScroller");
-        if (!list || !scroller) return;
-
-        function fmtDate(iso) {
-          try {
-            return new Date(iso).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "2-digit" });
-          } catch (e) {
-            return "";
-          }
-        }
-
-        function clearList() {
-          while (list.firstChild) list.removeChild(list.firstChild);
-        }
-
-        function makeEl(tag, className, text) {
-          var el = document.createElement(tag);
-          if (className) el.className = className;
-          if (typeof text === "string") el.textContent = text;
-          return el;
-        }
-
-        function buildCard(repo) {
-          var a = document.createElement("a");
-          a.className = "github-card";
-          a.href = repo.html_url;
-          a.target = "_blank";
-          a.rel = "noopener noreferrer";
-          a.setAttribute("role", "listitem");
-          a.setAttribute("aria-label", repo.name);
-
-          var top = makeEl("div", "github-card__top");
-          var name = makeEl("div", "github-card__name", repo.name);
-          top.appendChild(name);
-
-          var desc = makeEl("div", "github-card__desc", repo.description || "No description yet.");
-          var meta = makeEl("div", "github-card__meta");
-
-          var left = makeEl("div", "github-card__meta-left");
-          var lang = repo.language ? makeEl("span", "github-pill", repo.language) : null;
-          var stars = makeEl("span", "github-pill", "★ " + String(repo.stargazers_count || 0));
-          if (lang) left.appendChild(lang);
-          left.appendChild(stars);
-
-          var right = makeEl("div", "github-card__meta-right", "Updated " + fmtDate(repo.updated_at));
-
-          meta.appendChild(left);
-          meta.appendChild(right);
-
-          a.appendChild(top);
-          a.appendChild(desc);
-          a.appendChild(meta);
-
-          return a;
-        }
-
-        function render(repos) {
-          clearList();
-          repos.forEach(function (r) {
-            list.appendChild(buildCard(r));
-          });
-        }
-
-        function getCacheKey() {
-          return "kp_github_repos_" + username;
-        }
-
-        function readCache() {
-          try {
-            var raw = localStorage.getItem(getCacheKey());
-            if (!raw) return null;
-            var parsed = JSON.parse(raw);
-            if (!parsed || !parsed.ts || !Array.isArray(parsed.data)) return null;
-            var ageMs = Date.now() - parsed.ts;
-            if (ageMs > cacheHours * 60 * 60 * 1000) return null;
-            return parsed.data;
-          } catch (e) {
-            return null;
-          }
-        }
-
-        function writeCache(data) {
-          try {
-            localStorage.setItem(getCacheKey(), JSON.stringify({ ts: Date.now(), data: data }));
-          } catch (e) {}
-        }
-
-        function fetchRepos() {
-          var url =
-            "https://api.github.com/users/" +
-            encodeURIComponent(username) +
-            "/repos?per_page=100&sort=updated";
-
-          return fetch(url, {
-            headers: { Accept: "application/vnd.github+json" }
-          })
-            .then(function (res) {
-              if (!res.ok) throw new Error("GitHub API error");
-              return res.json();
-            })
-            .then(function (data) {
-              var cleaned = (data || [])
-                .filter(function (r) {
-                  return r && !r.fork && !r.archived;
-                })
-                .sort(function (a, b) {
-                  return new Date(b.updated_at).getTime() - new Date(a.updated_at).getTime();
-                })
-                .slice(0, maxRepos);
-
-              writeCache(cleaned);
-              return cleaned;
-            });
-        }
-
-        var cached = readCache();
-        if (cached && cached.length) {
-          render(cached);
-        } else {
-          fetchRepos()
-            .then(function (repos) {
-              if (repos && repos.length) render(repos);
-              else {
-                clearList();
-                var empty = makeEl("div", "github-strip__empty", "No repositories to show right now.");
-                list.appendChild(empty);
-              }
-            })
-            .catch(function () {
-              clearList();
-              var fail = makeEl(
-                "div",
-                "github-strip__empty",
-                "Could not load GitHub projects (rate limit or network)."
-              );
-              list.appendChild(fail);
-            });
-        }
-
-        function scrollByAmount(dir) {
-          var amount = Math.max(260, Math.floor(scroller.clientWidth * 0.85));
-          scroller.scrollBy({ left: dir === "left" ? -amount : amount, behavior: "smooth" });
-        }
-
-        var btns = document.querySelectorAll("[data-github-scroll]");
-        btns.forEach(function (b) {
-          b.addEventListener("click", function () {
-            scrollByAmount(b.getAttribute("data-github-scroll"));
-          });
-        });
-
-        scroller.addEventListener("keydown", function (e) {
-          if (e.key === "ArrowLeft") scrollByAmount("left");
-          if (e.key === "ArrowRight") scrollByAmount("right");
-        });
-      })();
-    </script>
-
-    <style>
-      :root {
-        --accent: #20fd14;
-        --bg: #000;
-        --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
-        --radius: 10px;
-        --max: 120rem;
-        --headerH: 9rem;
-
-        --glassBg: rgba(12, 14, 16, 0.78);
-        --glassBorder: rgba(255, 255, 255, 0.10);
-
-        --textSoft: rgb(190, 190, 190);
-        --textSub: rgb(149, 149, 149);
-        --textOnGlass: #eee;
-
-        --titleShadow: 0 12px 30px rgba(0, 0, 0, 0.55);
-      }
-
-      *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-      html {
-        font-size: 62.5%;
-        scroll-behavior: smooth;
-        font-family: "Source Sans 3", "Source Sans Pro", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      }
-      body {
-        background-color: var(--bg);
-        color: #fff;
-        line-height: 1.5;
-        overflow-x: hidden;
-        position: relative;
-        font-family: inherit;
-      }
-
-      button, input, select, textarea { font: inherit; }
-
-      [hidden] { display: none !important; }
-
-      body::before {
-        content: "";
-        position: fixed;
-        inset: 0;
-        z-index: -2;
-        background:
-          linear-gradient(to right, rgba(0, 0, 0, 0.80), rgba(37, 44, 49, 0.80)),
-          url("./svg/common-bg.svg");
-        background-position: center;
-        background-size: cover;
-        pointer-events: none;
-      }
-
-      body::after {
-        content: "";
-        position: fixed;
-        inset: 0;
-        z-index: -1;
-        background-image: url("./pics/LimeK.png");
-        background-repeat: no-repeat;
-        background-position: right 4% bottom 6%;
-        background-size: clamp(180px, 22vw, 360px);
-        opacity: 0.08;
-        pointer-events: none;
-      }
-
-      a { text-decoration: none; color: inherit; }
-      li { list-style: none; }
-      img { display: block; max-width: 100%; }
-
-      section { scroll-margin-top: calc(var(--headerH) + 1rem); }
-
-      a:focus-visible, button:focus-visible {
-        outline: 3px solid var(--accent);
-        outline-offset: 3px;
-        border-radius: 8px;
-      }
-
-      .skip-link {
-        position: absolute;
-        left: -9999px;
-        top: 1.2rem;
-        padding: 1rem 1.2rem;
-        background: #fff;
-        color: #000;
-        border-radius: 8px;
-        z-index: 9999;
-      }
-      .skip-link:focus { left: 1.2rem; }
-
-      .main-container { max-width: var(--max); margin: auto; width: 92%; }
-      .sec-pad { padding: 12rem 0; }
-      @media only screen and (max-width: 56.25em) { .sec-pad { padding: 8rem 0; } }
-
-      .glass-panel {
-        background: var(--glassBg);
-        backdrop-filter: blur(10px);
-        -webkit-backdrop-filter: blur(10px);
-        border: 1px solid var(--glassBorder);
-        border-radius: 18px;
-        box-shadow: var(--shadow);
-      }
-
-      .about__panel,
-      .footer__panel {
-        max-width: 112rem;
-        margin: 0 auto;
-        padding: clamp(2.4rem, 3vw, 5.2rem);
-      }
-      @media (min-width: 56.25em) {
-        .about__panel { max-width: 118rem; }
-      }
-
-      .heading-primary {
-        color: #fff;
-        font-size: clamp(3.6rem, 5vw, 6.3rem);
-        text-transform: uppercase;
-        letter-spacing: 3px;
-        text-align: center;
-        text-shadow: var(--titleShadow);
-      }
-
-      .heading-sec__mb-bg { margin-bottom: 11rem; }
-      @media only screen and (max-width: 56.25em) { .heading-sec__mb-bg { margin-bottom: 8rem; } }
-
-      .heading-sec__mb-med { margin-bottom: 5.5rem; }
-      @media only screen and (max-width: 56.25em) { .heading-sec__mb-med { margin-bottom: 4.5rem; } }
-
-      .heading-sec__main,
-      .heading-sec__mainAbout {
-        display: block;
-        font-size: clamp(2.6rem, 3vw, 4rem);
-        text-transform: uppercase;
-        letter-spacing: 3px;
-        text-align: center;
-        margin-bottom: 3.5rem;
-        position: relative;
-        text-shadow: var(--titleShadow);
-        color: #fff;
-      }
-
-      .heading-sec__main::after,
-      .heading-sec__mainAbout::after {
-        content: "";
-        position: absolute;
-        top: calc(100% + 1.5rem);
-        height: 5px;
-        width: 3rem;
-        background: var(--accent);
-        left: 50%;
-        transform: translateX(-50%);
-        border-radius: 999px;
-      }
-
-      .heading-sec__sub {
-        display: block;
-        text-align: center;
-        color: var(--textSub);
-        font-size: 2rem;
-        font-weight: 600;
-        max-width: 80rem;
-        margin: auto;
-        line-height: 1.6;
-        text-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
-      }
-
-      .heading-sm {
-        color: #fff;
-        font-size: 2.2rem;
-        text-transform: uppercase;
-        letter-spacing: 1px;
-        font-weight: 900;
-        text-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
-      }
-
-      .text-primary {
-        color: #fff;
-        font-size: clamp(1.9rem, 2.2vw, 2.5rem);
-        text-align: center;
-        width: 100%;
-        line-height: 1.6;
-        text-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
-      }
-
-      .btn {
-        background: #000;
-        color: var(--accent);
-        text-transform: uppercase;
-        letter-spacing: 2px;
-        display: inline-block;
-        font-weight: 900;
-        border-radius: 8px;
-        box-shadow: var(--shadow);
-        transition: transform 0.2s ease, filter 0.2s ease, color 0.2s ease;
-      }
-      .btn:hover { transform: translateY(-2px); filter: brightness(1.04); color: #fff; }
-      .btn--bg { padding: 1.5rem 7rem; font-size: 2rem; }
-      .btn--med { padding: 1.5rem 5rem; font-size: 1.6rem; }
-      .btn--theme { background: var(--accent); color: #000; }
-      .dynamicBgClr { background: var(--accent); color: #000; }
-
-      .header {
-        position: fixed;
-        width: 100%;
-        z-index: 1000;
-        background: var(--glassBg);
-        backdrop-filter: blur(10px);
-        -webkit-backdrop-filter: blur(10px);
-        border-bottom: 1px solid var(--glassBorder);
-        box-shadow: 0 10px 100px rgba(0, 0, 0, 0.22);
-      }
-
-      .header__content {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        padding: 1rem 5rem;
-        min-height: var(--headerH);
-      }
-      @media only screen and (max-width: 56.25em) { .header__content { padding: 0 2rem; } }
-
-      .header__logo-container {
-        display: flex;
-        align-items: center;
-        cursor: pointer;
-        color: var(--accent);
-        transition: filter 0.2s ease;
-      }
-      .header__logo-container:hover { filter: brightness(1.10); }
-
-      .header__logo-img-cont {
-        width: 7rem;
-        height: 7rem;
-        border-radius: 50px;
-        overflow: hidden;
-        margin-right: 1.5rem;
-        background: var(--accent);
-      }
-      @media only screen and (max-width: 56.25em) {
-        .header__logo-img-cont { width: 4.5rem; height: 4.5rem; margin-right: 1.2rem; }
-      }
-      .header__logo-img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
-      .header__logo-sub { font-size: 1.8rem; text-transform: uppercase; font-weight: 900; letter-spacing: 1px; }
-
-      .header__main { display: flex; align-items: center; gap: 1rem; }
-      .header__links { display: flex; }
-      @media only screen and (max-width: 37.5em) { .header__links { display: none; } }
-
-      .header__link {
-        padding: 2.2rem 2.2rem;
-        display: inline-block;
-        font-size: 1.6rem;
-        color: var(--accent);
-        text-transform: uppercase;
-        letter-spacing: 1px;
-        font-weight: 900;
-        transition: background 0.2s ease, filter 0.2s ease;
-        border-radius: 10px;
-      }
-      .header__link:hover { filter: brightness(1.10); background: rgba(32, 253, 20, 0.10); }
-
-      .header__main-ham-menu-cont {
-        display: none;
-        width: 4.2rem;
-        height: 4.2rem;
-        border-radius: 12px;
-        background: rgba(255, 255, 255, 0.06);
-        border: 1px solid rgba(255, 255, 255, 0.14);
-        align-items: center;
-        justify-content: center;
-        cursor: pointer;
-        user-select: none;
-      }
-      @media only screen and (max-width: 37.5em) { .header__main-ham-menu-cont { display: inline-flex; } }
-
-      .nav-icon {
-        width: 2.2rem;
-        height: 1.6rem;
-        display: inline-flex;
-        flex-direction: column;
-        justify-content: space-between;
-      }
-      .nav-icon span {
-        height: 2px;
-        width: 100%;
-        background: var(--accent);
-        border-radius: 999px;
-        transition: transform 0.22s ease, opacity 0.22s ease;
-      }
-
-      .header__main-ham-menu-cont[aria-expanded="true"] .nav-icon span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-      .header__main-ham-menu-cont[aria-expanded="true"] .nav-icon span:nth-child(2) { opacity: 0; }
-      .header__main-ham-menu-cont[aria-expanded="true"] .nav-icon span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-      .header__sm-menu {
-        position: absolute;
-        z-index: 1100;
-        max-height: calc(100svh - var(--headerH));
-        overflow-y: auto;
-        top: 100%;
-        left: 0;
-        background: rgba(12, 14, 16, 0.90);
-        backdrop-filter: blur(10px);
-        -webkit-backdrop-filter: blur(10px);
-        width: 100%;
-        border-top: 1px solid rgba(255, 255, 255, 0.12);
-      }
-
-      .header__sm-menu-link a {
-        display: block;
-        padding: 2.1rem 2.4rem;
-        font-size: 1.6rem;
-        color: var(--accent);
-        text-align: right;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-        font-weight: 900;
-        text-transform: uppercase;
-        letter-spacing: 2px;
-        transition: filter 0.2s ease, background 0.2s ease;
-      }
-      .header__sm-menu-link a:hover { filter: brightness(1.10); background: rgba(32, 253, 20, 0.10); }
-
-      .d-none { display: none; }
-
-      .site-socials {
-        position: fixed;
-        left: 0;
-        top: 50%;
-        transform: translateY(-50%);
-        z-index: 900;
-        border: 2px solid rgba(238, 238, 238, 0.85);
-        border-left: 0;
-        background: rgba(0, 0, 0, 0.30);
-        backdrop-filter: blur(6px);
-        -webkit-backdrop-filter: blur(6px);
-      }
-
-      .site-socials__link {
-        width: 5.2rem;
-        height: 5.2rem;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        border-bottom: 2px solid rgba(238, 238, 238, 0.85);
-        transition: background 0.2s ease;
-      }
-      .site-socials__link:hover { background: rgba(255, 255, 255, 0.10); }
-      .site-socials__link--last { border-bottom: 0; }
-
-      .site-socials__icon,
-      .main-footer__icon {
-        width: 2.8rem;
-        height: 2.8rem;
-        object-fit: contain;
-      }
-
-      @media only screen and (max-width: 56.25em) { .site-socials { display: none; } }
-
-      .home-hero {
-        min-height: 100vh;
-        min-height: 100svh;
-        height: 100vh;
-        height: 100svh;
-        position: relative;
-        padding-top: var(--headerH);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-      }
-
-      .home-hero__content {
-        position: relative;
-        z-index: 1;
-        max-width: 90rem;
-        width: 92%;
-        text-align: center;
-        padding: 6rem 0 8rem 0;
-      }
-      @media only screen and (max-width: 37.5em) { .home-hero__content { padding: 10rem 0 10rem 0; } }
-
-      .home-hero__info { margin: 3rem auto 0 auto; max-width: 80rem; }
-      .home-hero__cta { margin-top: 5rem; text-align: center; }
-
-      .home-hero__mouse-scroll-cont {
-        position: absolute;
-        z-index: 2;
-        bottom: 2.2%;
-        left: 50%;
-        transform: translateX(-50%);
-      }
-      @media only screen and (max-width: 37.5em) { .home-hero__mouse-scroll-cont { display: none; } }
-
-      .about { background: transparent; }
-
-      .about__content { display: grid; grid-template-columns: 1fr 1fr; grid-gap: 10rem; }
-      @media only screen and (max-width: 56.25em) { .about__content { grid-template-columns: 1fr; grid-gap: 8rem; } }
-
-      .about__content-title {
-        font-weight: 900;
-        font-size: 2.8rem;
-        margin-bottom: 1rem;
-        color: #fff;
-        text-shadow: var(--titleShadow);
-      }
-      @media only screen and (max-width: 37.5em) { .about__content-title { font-size: 2.4rem; } }
-
-      .about__content-details-para {
-        font-size: 1.8rem;
-        color: var(--textSoft);
-        max-width: 60rem;
-        line-height: 1.7;
-        margin-bottom: 1rem;
-      }
-
-      .about__content-details-para strong { color: #fff; }
-
-      .about-link {
-        color: var(--accent);
-        text-decoration: underline;
-        text-decoration-thickness: 2px;
-        text-underline-offset: 3px;
-        font-weight: 700;
-      }
-
-      .about-link--sig {
-        color: var(--accent);
-        text-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
-      }
-
-      .about__content-main { display: flex; flex-direction: column; }
-      .about__contact-btn { margin-top: 3.2rem; align-self: center; }
-      .about__awards { margin-top: 3.8rem; }
-
-      .skills-groups { margin-top: 1.2rem; }
-      .skills-group { margin-top: 2.0rem; }
-      .skills-group:first-child { margin-top: 0; }
-
-      .skills-group__title {
-        font-size: 1.5rem;
-        letter-spacing: 2px;
-        text-transform: uppercase;
-        font-weight: 900;
-        color: var(--textSub);
-        margin: 0 0 1.2rem 0;
-      }
-
-      .skills { display: flex; flex-wrap: wrap; }
-      .skills__skill {
-        padding: 1rem 2rem;
-        margin-bottom: 1.5rem;
-        margin-right: 1.5rem;
-        font-size: 1.6rem;
-        background: rgba(255, 255, 255, 0.08);
-        border: 1px solid rgba(255, 255, 255, 0.10);
-        border-radius: 999px;
-        font-weight: 800;
-        color: var(--textOnGlass);
-      }
-
-      .projects__row {
-        display: grid;
-        grid-template-columns: 1.5fr 1fr;
-        grid-gap: 5rem;
-        margin-bottom: 11rem;
-      }
-      @media only screen and (max-width: 56.25em) {
-        .projects__row {
-          grid-template-columns: 1fr;
-          grid-gap: 3rem;
-          margin-bottom: 8rem;
-        }
-      }
-
-      .projects__row-img-cont {
-        overflow: hidden;
-        border-radius: 18px;
-        border: 1px solid rgba(255, 255, 255, 0.10);
-        box-shadow: var(--shadow);
-      }
-
-      .projects__row-img {
-        width: 100%;
-        height: 100%;
-        display: block;
-        object-fit: cover;
-        transform: scale(1.02);
-      }
-
-      .projects__row-content-title {
-        font-size: 2.6rem;
-        font-weight: 900;
-        color: #fff;
-        margin-bottom: 0.8rem;
-        text-shadow: var(--titleShadow);
-      }
-
-      .projects__row-content-desc {
-        font-size: 1.7rem;
-        color: var(--textSoft);
-        line-height: 1.7;
-        margin-bottom: 2.2rem;
-      }
-
-      .projects__meta {
-        font-size: 1.4rem;
-        letter-spacing: 2px;
-        text-transform: uppercase;
-        color: var(--textSub);
-        font-weight: 900;
-        margin-bottom: 1.2rem;
-      }
-
-      .main-footer {
-        padding: 0 0 6rem 0;
-      }
-
-      .main-footer__upper {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 4rem;
-        margin-bottom: 2.2rem;
-      }
-
-      @media (max-width: 56.25em) {
-        .main-footer__upper {
-          grid-template-columns: 1fr;
-        }
-      }
-
-      .main-footer__social-cont {
-        display: flex;
-        gap: 1.2rem;
-        margin-top: 1.4rem;
-        flex-wrap: wrap;
-      }
-
-      .footer-emails {
-        margin-top: 1.8rem;
-        font-size: 1.6rem;
-        color: var(--textSoft);
-        line-height: 1.6;
-      }
-      .footer-emails a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
-
-      .main-footer__short-desc {
-        margin-top: 1.4rem;
-        font-size: 1.8rem;
-        color: var(--textSoft);
-        line-height: 1.7;
-      }
-
-      .main-footer__lower {
-        padding-top: 2.2rem;
-        border-top: 1px solid rgba(255, 255, 255, 0.12);
-        font-size: 1.5rem;
-        color: var(--textSub);
-        text-align: center;
-        font-weight: 700;
-        letter-spacing: 1px;
-      }
-      .main-footer__lower a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
-
-      .github-strip {
-        padding: 9rem 0 3rem 0;
-      }
-
-      .github-strip__panel {
-        max-width: 118rem;
-        margin: 0 auto;
-        padding: clamp(2.4rem, 3vw, 4.4rem);
-      }
-
-      .github-strip__heading {
-        margin-bottom: 3rem;
-      }
-
-      .github-strip__controls {
-        display: grid;
-        grid-template-columns: auto 1fr auto;
-        gap: 1.2rem;
-        align-items: center;
-      }
-
-      .github-strip__btn {
-        width: 4.4rem;
-        height: 4.4rem;
-        border-radius: 12px;
-        border: 1px solid rgba(255, 255, 255, 0.14);
-        background: rgba(255, 255, 255, 0.06);
-        color: var(--accent);
-        font-size: 2.6rem;
-        font-weight: 900;
-        cursor: pointer;
-        transition: filter 0.2s ease, transform 0.2s ease;
-        box-shadow: var(--shadow);
-      }
-      .github-strip__btn:hover { filter: brightness(1.10); transform: translateY(-1px); }
-
-      .github-strip__scroller {
-        overflow-x: auto;
-        scroll-snap-type: x mandatory;
-        -webkit-overflow-scrolling: touch;
-        border-radius: 16px;
-        border: 1px solid rgba(255, 255, 255, 0.10);
-        background: rgba(255, 255, 255, 0.03);
-      }
-
-      .github-strip__list {
-        display: grid;
-        grid-auto-flow: column;
-        grid-auto-columns: minmax(240px, 320px);
-        gap: 1.2rem;
-        padding: 1.4rem;
-      }
-
-      .github-card {
-        scroll-snap-align: start;
-        border-radius: 16px;
-        background: rgba(12, 14, 16, 0.72);
-        border: 1px solid rgba(255, 255, 255, 0.10);
-        box-shadow: var(--shadow);
-        padding: 1.6rem;
-        display: grid;
-        gap: 1.2rem;
-        min-height: 16.5rem;
-        transition: transform 0.2s ease, filter 0.2s ease;
-      }
-      .github-card:hover { transform: translateY(-3px); filter: brightness(1.06); }
-
-      .github-card__top {
-        display: flex;
-        align-items: flex-start;
-        justify-content: space-between;
-        gap: 1.2rem;
-      }
-
-      .github-card__name {
-        font-size: 1.8rem;
-        font-weight: 900;
-        color: #fff;
-        letter-spacing: 1px;
-      }
-
-      .github-card__desc {
-        font-size: 1.5rem;
-        color: var(--textSoft);
-        line-height: 1.6;
-        min-height: 5.2rem;
-      }
-
-      .github-card__meta {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        gap: 1.2rem;
-        margin-top: 0.4rem;
-        flex-wrap: wrap;
-      }
-
-      .github-card__meta-left {
-        display: flex;
-        gap: 0.8rem;
-        flex-wrap: wrap;
-        align-items: center;
-      }
-
-      .github-pill {
-        font-size: 1.2rem;
-        font-weight: 900;
-        color: #000;
-        background: var(--accent);
-        border-radius: 999px;
-        padding: 0.6rem 1.0rem;
-        letter-spacing: 1px;
-      }
-
-      .github-card__meta-right {
-        font-size: 1.2rem;
-        color: var(--textSub);
-        font-weight: 800;
-        letter-spacing: 1px;
-      }
-
-      .github-strip__footer {
-        margin-top: 2.2rem;
-        text-align: center;
-      }
-
-      .github-strip__empty {
-        font-size: 1.6rem;
-        color: var(--textSoft);
-        padding: 1.2rem;
-      }
-
-      .github-card--skeleton {
-        background: rgba(255, 255, 255, 0.06);
-        border: 1px solid rgba(255, 255, 255, 0.10);
-        position: relative;
-        overflow: hidden;
-      }
-
-      .github-card--skeleton::after {
-        content: "";
-        position: absolute;
-        inset: 0;
-        transform: translateX(-40%);
-        background: linear-gradient(
-          to right,
-          transparent,
-          rgba(255, 255, 255, 0.10),
-          transparent
-        );
-        animation: githubShimmer 1.3s infinite;
-      }
-
-      @keyframes githubShimmer {
-        0% { transform: translateX(-60%); }
-        100% { transform: translateX(60%); }
-      }
-
-      @media (max-width: 56.25em) {
-        .github-strip__btn {
-          display: none;
-        }
-        .github-strip__list {
-          padding: 1.2rem 1.0rem;
-        }
-      }
-    </style>
   </body>
 </html>
