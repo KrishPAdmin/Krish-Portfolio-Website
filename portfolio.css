@@ -1,0 +1,120 @@
+.about:not(.journey) { scroll-margin-top: 2rem }
+.about .about__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(3rem, 5vw, 7rem);
+  margin-top: 5rem;
+}
+.about h3 { font-size: 2.6rem; letter-spacing: -.035em }
+.about p { margin: 1.8rem 0; color: var(--textSoft); font-size: 1.7rem; line-height: 1.75 }
+.about .btn { margin-top: 1.4rem }
+.profile { display: flex; align-items: center; gap: 1.8rem }
+.profile img { border-radius: 50%; border: 2px solid var(--accent); padding: 3px }
+.profile span, .timeline span { font-size: 1.4rem; color: var(--accent); font-weight: 700 }
+.toolkit { margin: 1.8rem 0; font-size: 1.6rem; font-weight: 700 }
+.toolkit details { border-top: 1px solid var(--glassBorder) }
+.toolkit details:last-child { border-bottom: 1px solid var(--glassBorder) }
+.toolkit summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.8rem 0;
+}
+.toolkit summary::-webkit-details-marker { display: none }
+.toolkit summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px }
+.toolkit small { margin-left: auto; color: var(--textSoft); font: 1.3rem monospace }
+.toolkit summary::after { content: "+"; font: 2.2rem/1 monospace; color: var(--accent) }
+.toolkit details[open] summary::after { content: "−" }
+.toolkit summary:hover, .toolkit details[open] summary { color: var(--accent) }
+.toolkit ul { display: flex; flex-wrap: wrap; gap: .8rem; padding-bottom: 1.8rem }
+.toolkit li {
+  font-size: 1.45rem;
+  font-weight: 600;
+  border-radius: .8rem;
+  padding: .65rem 1.2rem;
+  background: #ffffff0c;
+  border: 1px solid var(--glassBorder);
+}
+.toolkit details:last-child ul { display: grid }
+.toolkit details:last-child li { border-left: 2px solid var(--accent) }
+.about.journey { padding-top: 0 }
+.timeline { padding-left: 2.5rem; border-left: 1px solid #20fd1466; margin: 2rem 0 0 .6rem }
+.timeline li { position: relative }
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -3.05rem;
+  top: .6rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 5px #20fd141a;
+}
+.timeline h4 { font-size: 2rem; margin-top: .4rem }
+.timeline p { font-size: 1.6rem; margin: .5rem 0 2.4rem }
+.journey details {
+  border: 1px solid var(--glassBorder);
+  border-radius: 1.2rem;
+  margin-bottom: 1rem;
+  padding: 0 1.6rem;
+  background: #ffffff05;
+}
+.journey details[open] { border-color: #20fd1455 }
+.journey summary { padding: 1.4rem 0 }
+.journey details:not(:last-child) li { border-radius: 2rem }
+@media (max-width: 56.25em) {
+  .about .about__content { grid-template-columns: 1fr }
+  .profile img { width: 6rem; height: 6rem }
+  .about h3 { font-size: 2.2rem }
+  .toolkit, .about p { font-size: 1.5rem }
+}
+.page-scroll { display: none }
+@media (min-width: 64em) and (min-height: 32em) and (pointer: fine) and (forced-colors: none) {
+  html:has(.page-scroll:not([hidden])) { scrollbar-width: none }
+  body .main-container { width: min(92%, calc(100% - 13rem)) }
+  .page-scroll {
+    position: fixed;
+    z-index: 900;
+    top: 50%;
+    right: 1.2rem;
+    transform: translateY(-50%);
+    display: grid;
+    justify-items: center;
+    padding: 1.5rem .4rem 1.1rem;
+    border-radius: 3rem;
+    background: var(--glassBg);
+    border: 1px solid var(--glassBorder);
+    box-shadow: var(--shadow);
+    color: var(--accent);
+    font: bold 1.1rem monospace;
+    gap: 1rem;
+  }
+  .page-scroll input {
+    appearance: none;
+    writing-mode: vertical-lr;
+    direction: ltr;
+    width: 3rem;
+    height: clamp(14rem, 29vh, 34rem);
+    background: linear-gradient(var(--accent) var(--progress), #ffffff30 0) center / 3px 100% no-repeat;
+    cursor: pointer;
+  }
+  .page-scroll input::-webkit-slider-thumb {
+    appearance: none;
+    width: 1rem;
+    height: 2.8rem;
+    border-radius: 1rem;
+    background: var(--accent);
+    box-shadow: 0 0 12px #20fd1466;
+  }
+  .page-scroll input::-moz-range-thumb {
+    width: 1rem;
+    height: 2.8rem;
+    border: 0;
+    border-radius: 1rem;
+    background: var(--accent);
+    box-shadow: 0 0 12px #20fd1466;
+  }
+}

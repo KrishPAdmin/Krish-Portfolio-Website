@@ -11,6 +11,7 @@
     <link rel="icon" href="./pics/LimeK.png" type="image/png" />
 
     <link rel="preload" href="./fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./portfolio.css" />
   </head>
 
   <body>
@@ -35,6 +36,9 @@
           <ul class="header__links">
             <li class="header__link-wrapper">
               <a href="#home" class="header__link">Home</a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="#about" class="header__link">About</a>
             </li>
             <li class="header__link-wrapper">
               <a href="https://co-op.krishadmin.com" class="header__link" rel="noopener noreferrer">Co-op</a>
@@ -71,6 +75,7 @@
         <div class="header__sm-menu-content">
           <ul class="header__sm-menu-links">
             <li class="header__sm-menu-link"><a href="#home">Home</a></li>
+            <li class="header__sm-menu-link"><a href="#about">About</a></li>
             <li class="header__sm-menu-link"><a href="https://co-op.krishadmin.com" rel="noopener noreferrer">Co-op</a></li>
             <li class="header__sm-menu-link"><a href="https://notes.krishadmin.com" rel="noopener noreferrer">Notes</a></li>
             <li class="header__sm-menu-link"><a href="https://server.krishadmin.com" rel="noopener noreferrer">Servers</a></li>
@@ -167,142 +172,153 @@
       </div>
     </section>
 
-    <section id="about" class="about sec-pad">
-      <div class="main-container">
-        <div class="glass-panel about__panel">
-          <h2 class="heading heading-sec heading-sec__mb-med">
-            <span class="heading-sec__mainAbout">About Me</span>
-            <span class="heading-sec__sub">
-              I am a Computer Engineering student, but that is not all that I am!
-            </span>
-          </h2>
-
-          <div class="about__content">
-            <div class="about__content-main">
-              <h3 class="about__content-title">Get to know me!</h3>
-              <div class="about__content-details">
-                <p class="about__content-details-para">
-                  Hey, it’s <strong>Krish Patel</strong>. I am a <strong>Computer Engineering student</strong> at Toronto Metropolitan University and a <strong>DCGPU Virtualization Validation Co-op at AMD</strong>. I focus on building reliable systems through hands-on validation and automation in <strong>Python</strong> and <strong>Bash</strong> on <strong>Linux</strong>. My work includes crafting repeatable test flows, performing kernel and driver level checks, parsing registers and logs for fast triage, and documenting clear runbooks that help teams move from bug to fix with less friction.
-                  <br /><br />
-                  My project portfolio spans personal endeavors, collaborative initiatives within <strong>school engineering teams</strong> such as TMAV, and participation in engineering competitions. Through these experiences I have learned to scope problems, prototype quickly, communicate tradeoffs, and ship results that stand up under constraint.
-                  <br /><br />
-                  Outside of academics, I run a growing home lab centered on <strong>Ryzen powered servers</strong>. I design, build, and tune my stack, containerize services, and keep a strong focus on observability, backup, and automation. You can see snapshots of builds and notes at
-                  <a class="about-link about-link--sig" href="https://server.krishadmin.com" rel="noopener noreferrer">server.krishadmin.com</a>.
-                  <br /><br />
-                  My hobbies include exploring new operating systems, deploying Docker containers, and always looking for ways to optimize performance and reliability.
-                </p>
-              </div>
-
-              <a
-                href="https://contact.krishadmin.com"
-                class="btn btn--med btn--theme dynamicBgClr about__contact-btn"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Contact Me
-              </a>
-
-              <div class="about__awards">
-                <h3 class="about__content-title">My Awards</h3>
-                <div class="skills">
-                  <div class="skills__skill"><a class="about-link" href="https://github.com/KrishPAdmin/MEC-2025-Sr-Design-Parking-Garage" target="_blank" rel="noopener noreferrer">1st place at Metropolitian Engineering Competition - 2025</a></div>
-                  <div class="skills__skill">2nd place at Metropolitian Engineering Competition - 2023</div>
-                  <div class="skills__skill">4th place at AEAC - Aerial Evolution Association of Canada 2023</div>
-                  <div class="skills__skill"><a class="about-link" href="https://www.oec-cio.ca" target="_blank" rel="noopener noreferrer">4th place at Ontario Engineering Competition - 2023</a></div>
-                  <div class="skills__skill">1st place at Metropolitian Engineering Competition - 2022</div>
-                  <div class="skills__skill">3rd place at Ryerson Engineering Competition - 2021</div>
-                  <div class="skills__skill">Excellence in IB HL Business</div>
-                </div>
+    <section id="about" class="about sec-pad" aria-labelledby="about-one">
+      <div class="main-container glass-panel about__panel">
+        <h2 id="about-one" class="heading-sec__mainAbout">About Me 1</h2>
+        <div class="about__content">
+          <div>
+            <div class="profile">
+              <img src="./pics/Krish_Patel_Face.jpg" alt="" width="82" height="82" />
+              <div>
+                <h3>Krish Patel</h3>
+                <span>Virtualization Validation Engineer @ AMD</span>
               </div>
             </div>
-
-            <div class="about__content-skills">
-              <h3 class="about__content-title">My Skills</h3>
-
-              <div class="skills-groups">
-                <div class="skills-group">
-                  <h4 class="skills-group__title">Highlights</h4>
-                  <div class="skills">
-                    <div class="skills__skill"><a class="about-link" href="https://tutor.krishadmin.com" rel="noopener noreferrer">Tutoring</a></div>
-                    <div class="skills__skill"><a class="about-link" href="https://github.com/KrishPAdmin" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-                    <div class="skills__skill"><a class="about-link" href="https://www.youtube.com/channel/UCPOpecefAO1ub4KB50wDmjg" target="_blank" rel="noopener noreferrer">YouTube</a></div>
-                    <div class="skills__skill"><a class="about-link" href="https://server.krishadmin.com" rel="noopener noreferrer">Server Setup + Administration</a></div>
-                    <div class="skills__skill">First-Aid</div>
-                    <div class="skills__skill">Cisco Certified Network Associate Course <strong>(CCNA)</strong></div>
-                  </div>
-                </div>
-
-                <div class="skills-group">
-                  <h4 class="skills-group__title">Scripting and Programming</h4>
-                  <div class="skills">
-                    <div class="skills__skill">Python</div>
-                    <div class="skills__skill">Bash</div>
-                    <div class="skills__skill">SQL</div>
-                    <div class="skills__skill">MATLAB</div>
-                    <div class="skills__skill">YAML</div>
-                    <div class="skills__skill">Ansible</div>
-                    <div class="skills__skill">Java</div>
-                    <div class="skills__skill">C/C++</div>
-                    <div class="skills__skill">HTML/CSS</div>
-                    <div class="skills__skill">PHP</div>
-                  </div>
-                </div>
-
-                <div class="skills-group">
-                  <h4 class="skills-group__title">Networking</h4>
-                  <div class="skills">
-                    <div class="skills__skill">DHCP</div>
-                    <div class="skills__skill">VLANs</div>
-                    <div class="skills__skill">Subnets</div>
-                    <div class="skills__skill">UniFi/Cisco Routing & Switching</div>
-                    <div class="skills__skill">Port Mapping</div>
-                    <div class="skills__skill">Firewall Configuration</div>
-                    <div class="skills__skill">Cloudflare Tunnels</div>
-                    <div class="skills__skill">WireGuard</div>
-                    <div class="skills__skill">Twingate</div>
-                    <div class="skills__skill">Docker Networks</div>
-                  </div>
-                </div>
-
-                <div class="skills-group">
-                  <h4 class="skills-group__title">Server Infrastructure</h4>
-                  <div class="skills">
-                    <div class="skills__skill">Clusters (Proxmox)</div>
-                    <div class="skills__skill">Docker Swarm</div>
-                    <div class="skills__skill">Kubernetes</div>
-                    <div class="skills__skill">GitLab</div>
-                    <div class="skills__skill">Nginx Proxy Manager</div>
-                    <div class="skills__skill">n8n</div>
-                    <div class="skills__skill">Kernel Debug</div>
-                    <div class="skills__skill">GIM/ROCm Drivers</div>
-                    <div class="skills__skill">HTTP Servers (Apache, IIS)</div>
-                    <div class="skills__skill">Portainer</div>
-                    <div class="skills__skill">Virt-Manager</div>
-                    <div class="skills__skill">NFS</div>
-                    <div class="skills__skill">BMCs</div>
-                    <div class="skills__skill">IFWI</div>
-                  </div>
-                </div>
-
-                <div class="skills-group">
-                  <h4 class="skills-group__title">Hardware and Operating Systems</h4>
-                  <div class="skills">
-                    <div class="skills__skill">Building Computers/Servers & Network Solutions</div>
-                    <div class="skills__skill">PiKVM</div>
-                    <div class="skills__skill">Oscilloscope</div>
-                    <div class="skills__skill">Function Generator</div>
-                    <div class="skills__skill">Ubuntu</div>
-                    <div class="skills__skill">Windows Server/Hyper-V</div>
-                    <div class="skills__skill">CentOS</div>
-                    <div class="skills__skill">Proxmox</div>
-                    <div class="skills__skill">Synology</div>
-                    <div class="skills__skill">Alibaba Cloud Linux</div>
-                  </div>
-                </div>
-              </div>
+            <p>I like figuring out why a system fails, especially when the same test passed yesterday. At AMD, I work on data center GPU virtualization. I use Python and Bash to reproduce failures on Linux, then dig through driver logs and registers to narrow down the cause.</p>
+            <p>I graduated in computer engineering from Toronto Metropolitan University. Building autonomous aircraft with TMAV taught me how much a team relies on clear communication. After our 2023 competition, I became the team’s communications lead.</p>
+            <p>Outside work, I run a <a class="about-link" href="https://server.krishadmin.com">Ryzen home lab</a>. It’s where I try new operating systems, deploy Docker services and work out how to keep everything backed up.</p>
+            <a class="btn btn--med btn--theme" href="https://contact.krishadmin.com">Contact me</a>
+          </div>
+          <div>
+            <h3>My skills &amp; awards</h3>
+            <div class="toolkit">
+                <details open>
+                  <summary>Scripting and Programming <small>10</small></summary>
+                  <ul>
+                    <li>Python</li>
+                    <li>Bash</li>
+                    <li>SQL</li>
+                    <li>MATLAB</li>
+                    <li>YAML</li>
+                    <li>Ansible</li>
+                    <li>Java</li>
+                    <li>C/C++</li>
+                    <li>HTML/CSS</li>
+                    <li>PHP</li>
+                  </ul>
+                </details>
+                <details>
+                  <summary>Server Infrastructure <small>14</small></summary>
+                  <ul>
+                    <li>Clusters (Proxmox)</li>
+                    <li>Docker Swarm</li>
+                    <li>Kubernetes</li>
+                    <li>GitLab</li>
+                    <li>Nginx Proxy Manager</li>
+                    <li>n8n</li>
+                    <li>Kernel Debug</li>
+                    <li>GIM/ROCm Drivers</li>
+                    <li>HTTP Servers (Apache, IIS)</li>
+                    <li>Portainer</li>
+                    <li>Virt-Manager</li>
+                    <li>NFS</li>
+                    <li>BMCs</li>
+                    <li>IFWI</li>
+                  </ul>
+                </details>
+                <details>
+                  <summary>Networking <small>10</small></summary>
+                  <ul>
+                    <li>DHCP</li>
+                    <li>VLANs</li>
+                    <li>Subnets</li>
+                    <li>UniFi/Cisco Routing & Switching</li>
+                    <li>Port Mapping</li>
+                    <li>Firewall Configuration</li>
+                    <li>Cloudflare Tunnels</li>
+                    <li>WireGuard</li>
+                    <li>Twingate</li>
+                    <li>Docker Networks</li>
+                  </ul>
+                </details>
+                <details>
+                  <summary>Hardware and Operating Systems <small>10</small></summary>
+                  <ul>
+                    <li>Building Computers/Servers & Network Solutions</li>
+                    <li>PiKVM</li>
+                    <li>Oscilloscope</li>
+                    <li>Function Generator</li>
+                    <li>Ubuntu</li>
+                    <li>Windows Server/Hyper-V</li>
+                    <li>CentOS</li>
+                    <li>Proxmox</li>
+                    <li>Synology</li>
+                    <li>Alibaba Cloud Linux</li>
+                  </ul>
+                </details>
+                <details>
+                  <summary>Highlights <small>6</small></summary>
+                  <ul>
+                    <li><a class="about-link" href="https://tutor.krishadmin.com" rel="noopener noreferrer">Tutoring</a></li>
+                    <li><a class="about-link" href="https://github.com/KrishPAdmin" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a class="about-link" href="https://www.youtube.com/channel/UCPOpecefAO1ub4KB50wDmjg" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                    <li><a class="about-link" href="https://server.krishadmin.com" rel="noopener noreferrer">Server Setup + Administration</a></li>
+                    <li>First-Aid</li>
+                    <li>Cisco Certified Network Associate Course <strong>(CCNA)</strong></li>
+                  </ul>
+                </details>
+                <details>
+                  <summary>Awards <small>7</small></summary>
+                  <ul>
+                    <li><a class="about-link" href="https://github.com/KrishPAdmin/MEC-2025-Sr-Design-Parking-Garage" target="_blank" rel="noopener noreferrer">1st place at Metropolitan Engineering Competition - 2025</a></li>
+                    <li>2nd place at Metropolitan Engineering Competition - 2023</li>
+                    <li>4th place at AEAC - Aerial Evolution Association of Canada 2023</li>
+                    <li><a class="about-link" href="https://www.oec-cio.ca" target="_blank" rel="noopener noreferrer">4th place at Ontario Engineering Competition - 2023</a></li>
+                    <li>1st place at Metropolitan Engineering Competition - 2022</li>
+                    <li>3rd place at Ryerson Engineering Competition - 2021</li>
+                    <li>Excellence in IB HL Business</li>
+                  </ul>
+                </details>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
 
+    <section id="about-2" class="about journey sec-pad" aria-labelledby="about-two">
+      <div class="main-container glass-panel about__panel">
+        <h2 id="about-two" class="heading-sec__mainAbout">About Me 2</h2>
+        <div class="about__content">
+          <div>
+            <h3>My engineering journey</h3>
+            <ol class="timeline">
+              <li>
+                <span>Today · AMD</span>
+                <h4>Validating virtualized GPUs</h4>
+                <p>My <a class="about-link" href="https://co-op.krishadmin.com">PEY co-op</a> at AMD led to my current work in virtualization validation. I automate Linux tests and document how to reproduce kernel and driver failures.</p>
+              </li>
+              <li>
+                <span>2025 · Toronto Metropolitan University</span>
+                <h4>First place in senior design</h4>
+                <p>Our <a class="about-link" href="https://github.com/KrishPAdmin/MEC-2025-Sr-Design-Parking-Garage">parking garage project</a> took first place at the Metropolitan Engineering Competition.</p>
+              </li>
+              <li>
+                <span>2023–2024 · Team projects</span>
+                <h4>From drones to wearables</h4>
+                <p>With TMAV, I worked on autonomous flight and later led communications. At MakeUofT, our team built a wearable camera that transcribes conversations.</p>
+              </li>
+              <li>
+                <span>Since 2021 · Home lab</span>
+                <h4>Running my own infrastructure</h4>
+                <p>A repurposed laptop was one of my first servers. Today I use my <a class="about-link" href="https://server.krishadmin.com">home lab</a> to experiment with virtualization, networking and backups.</p>
+              </li>
+            </ol>
+          </div>
+          <div>
+            <h3>Skills &amp; recognition</h3>
+            <div id="journey-skills"></div>
+            <a class="btn btn--med btn--theme" href="https://contact.krishadmin.com">Get in touch</a>
+          </div>
         </div>
       </div>
     </section>
@@ -477,6 +493,11 @@
       </div>
     </footer>
 
+    <div class="page-scroll" hidden>
+      <input type="range" min="0" max="100" step="0.1" value="0" aria-label="Scroll page" aria-orientation="vertical" />
+      <span aria-hidden="true">0%</span>
+    </div>
+    <script src="./portfolio.js"></script>
     <script>
       (function () {
         var btn = document.querySelector(".header__main-ham-menu-cont");
@@ -529,7 +550,7 @@
         });
 
         window.addEventListener("resize", function () {
-          if (window.matchMedia && window.matchMedia("(min-width: 901px)").matches) setOpen(false);
+          if (window.matchMedia && window.matchMedia("(min-width: 1025px)").matches) setOpen(false);
         });
 
         setOpen(false);
@@ -970,7 +991,7 @@
 
       .header__main { display: flex; align-items: center; gap: 1rem; }
       .header__links { display: flex; }
-      @media only screen and (max-width: 56.25em) { .header__links { display: none; } }
+      @media only screen and (max-width: 64em) { .header__links { display: none; } }
 
       .header__link {
         padding: 1.3rem clamp(1rem, 1.4vw, 2.2rem);
@@ -997,7 +1018,7 @@
         cursor: pointer;
         user-select: none;
       }
-      @media only screen and (max-width: 56.25em) { .header__main-ham-menu-cont { display: inline-flex; } }
+      @media only screen and (max-width: 64em) { .header__main-ham-menu-cont { display: inline-flex; } }
 
       .nav-icon {
         width: 2.2rem;
@@ -1116,70 +1137,12 @@
       }
       @media only screen and (max-width: 37.5em) { .home-hero__mouse-scroll-cont { display: none; } }
 
-      .about { background: transparent; }
-
-      .about__content { display: grid; grid-template-columns: 1fr 1fr; grid-gap: 10rem; }
-      @media only screen and (max-width: 56.25em) { .about__content { grid-template-columns: 1fr; grid-gap: 8rem; } }
-
-      .about__content-title {
-        font-weight: 800;
-        font-size: 2.8rem;
-        margin-bottom: 1rem;
-        color: #fff;
-        text-shadow: var(--titleShadow);
-      }
-      @media only screen and (max-width: 37.5em) { .about__content-title { font-size: 2.4rem; } }
-
-      .about__content-details-para {
-        font-size: 1.8rem;
-        color: var(--textSoft);
-        max-width: 60rem;
-        line-height: 1.7;
-        margin-bottom: 1rem;
-      }
-
-      .about__content-details-para strong { color: #fff; }
-
       .about-link {
         color: var(--accent);
         text-decoration: underline;
         text-decoration-thickness: 2px;
         text-underline-offset: 3px;
         font-weight: 700;
-      }
-
-      .about-link--sig {
-        color: var(--accent);
-        text-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
-      }
-
-      .about__content-main { display: flex; flex-direction: column; }
-      .about__contact-btn { margin-top: 3.2rem; align-self: center; }
-      .about__awards { margin-top: 3.8rem; }
-
-      .skills-groups { margin-top: 1.2rem; }
-      .skills-group { margin-top: 2.0rem; }
-      .skills-group:first-child { margin-top: 0; }
-
-      .skills-group__title {
-        font-size: 1.5rem;
-        letter-spacing: .07em;
-        text-transform: uppercase;
-        font-weight: 800;
-        color: var(--textSub);
-        margin: 0 0 1.2rem 0;
-      }
-
-      .skills { display: flex; flex-wrap: wrap; }
-      .skills__skill {
-        padding: .75rem 1.4rem;
-        margin: 0 .9rem .9rem 0;
-        font-size: 1.5rem;
-        background: rgba(255, 255, 255, 0.08);
-        border: 1px solid rgba(255, 255, 255, 0.10);
-        border-radius: 10px;
-        font-weight: 600;
-        color: var(--textOnGlass);
       }
 
       .projects__row {
