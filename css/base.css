@@ -425,21 +425,17 @@ h1, h2, h3, h4, .heading-primary, .header__logo-sub, .header__link, .btn, .notes
 /* A short pulse runs along the rule while the heading is in view. */
 .title-signal {
   position: relative;
-  --rule: min(100%, 3.6em);
-  --start: 0%;
   --offset: .65rem;
 }
 :is(h1, .heading-sec__main, .heading-sec__mainAbout, #notes > h2).title-signal {
-  --rule: min(70%, 5.5em);
-  --start: calc((100% - var(--rule)) / 2);
   --offset: 1rem;
 }
 .title-signal::before, .title-signal::after {
   content: "";
   position: absolute;
-  left: var(--start);
+  left: var(--rule-start, 0px);
   top: calc(100% + var(--offset));
-  width: var(--rule);
+  width: var(--rule-width, 0px);
   height: 1px;
   border-radius: 2px;
   pointer-events: none;

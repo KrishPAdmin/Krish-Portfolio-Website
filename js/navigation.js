@@ -129,11 +129,27 @@ const headingObserver = new IntersectionObserver(entries => {
 const headings = document.querySelectorAll(
   'main h1, main h2:not(.heading-sec), main .heading-sec__main'
 );
+// Measure the text, including nested spans and the widest line of a wrapped title.
+function sizeHeadingLight(heading) {
+  const range = document.createRange();
+  range.selectNodeContents(heading);
+  const text = range.getBoundingClientRect();
+  const box = heading.getBoundingClientRect();
+  heading.style.setProperty('--rule-start', (text.left - box.left) + 'px');
+  heading.style.setProperty('--rule-width', text.width + 'px');
+}
+
+const headingSizes = new ResizeObserver(entries => {
+  for (const entry of entries) sizeHeadingLight(entry.target);
+});
+document.fonts.ready.then(() => headings.forEach(sizeHeadingLight));
+
 for (const heading of headings) {
   // Sample once per heading so each sweep retains its phase on re-entry.
   const duration = 5 + Math.random() * 2;
   heading.style.setProperty('--sweep-time', duration + 's');
   heading.style.setProperty('--sweep-delay', -Math.random() * duration * 2 + 's');
   heading.classList.add('title-signal');
+  headingSizes.observe(heading);
   headingObserver.observe(heading);
 }
