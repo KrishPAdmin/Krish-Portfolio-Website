@@ -1,0 +1,89 @@
+const rail = document.querySelector('.page-scroll');
+const slider = rail.querySelector('input');
+const percent = rail.querySelector('span');
+
+function scrollDistance() {
+  return document.documentElement.scrollHeight - window.innerHeight;
+}
+
+function updateRail() {
+  const distance = scrollDistance();
+  highlightSection();
+  rail.hidden = distance <= 0;
+  const progress = Math.min(100, Math.max(0, 100 * window.scrollY / (distance || 1)));
+  slider.value = progress;
+  rail.style.setProperty('--progress', progress + '%');
+  percent.textContent = Math.round(progress) + '%';
+  slider.setAttribute('aria-valuetext', percent.textContent);
+}
+
+slider.addEventListener('input', () => {
+  window.scrollTo({top: scrollDistance() * slider.valueAsNumber / 100, behavior: 'instant'});
+});
+slider.addEventListener('keydown', event => {
+  const steps = {ArrowDown: 48, ArrowUp: -48, PageDown: innerHeight * .9, PageUp: -innerHeight * .9};
+  if (Object.hasOwn(steps, event.key)) {
+    event.preventDefault();
+    window.scrollBy({top: steps[event.key], behavior: 'instant'});
+  }
+});
+window.addEventListener('scroll', updateRail, {passive: true});
+window.addEventListener('resize', updateRail);
+new ResizeObserver(updateRail).observe(document.body);
+
+document.querySelector('#yearNow').textContent = new Date().getFullYear();
+
+const menu = document.querySelector('#mobileMenu');
+const toggle = document.querySelector('[aria-controls="mobileMenu"]');
+const picker = rail.querySelector('.section-picker');
+const sections = menu.querySelector('.sections');
+picker.append(sections.cloneNode(true));
+
+toggle.addEventListener('click', () => {
+  menu.showModal();
+  toggle.setAttribute('aria-expanded', 'true');
+});
+menu.addEventListener('close', () => toggle.setAttribute('aria-expanded', 'false'));
+menu.addEventListener('click', event => {
+  if (event.target === menu || event.target.closest('a')) menu.close();
+});
+matchMedia('(max-width: 64em)').addEventListener('change', () => menu.close());
+
+const targets = Array.from(sections.querySelectorAll('a'), link => document.querySelector(link.hash));
+const shortcuts = document.querySelectorAll('.sections a');
+let currentSection;
+function highlightSection() {
+  const atEnd = window.scrollY >= scrollDistance() - 2;
+  const active = atEnd ? targets.at(-1) :
+    targets.filter(section => section.getBoundingClientRect().top <= innerHeight * .38).at(-1);
+  if (currentSection === active) return;
+  currentSection = active;
+  for (const link of shortcuts) {
+    if (link.hash === '#' + active?.id) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  }
+}
+
+rail.addEventListener('pointerenter', () => rail.classList.remove('dismissed'));
+slider.addEventListener('focus', () => rail.classList.remove('dismissed'));
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  if (picker.contains(document.activeElement)) slider.focus();
+  rail.classList.add('dismissed');
+});
+picker.addEventListener('click', event => {
+  const link = event.target.closest('a');
+  if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  const target = document.querySelector(link.hash);
+  rail.classList.add('dismissed');
+  if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+  target.focus({preventScroll: true});
+  target.scrollIntoView({behavior: 'instant', block: 'start'});
+});
+
+if (location.hash === '#about-2') {
+  history.replaceState(null, '', '#about');
+  document.querySelector('#about').scrollIntoView({behavior: 'instant'});
+}
+updateRail();

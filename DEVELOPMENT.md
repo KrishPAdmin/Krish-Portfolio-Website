@@ -1,0 +1,73 @@
+# Krish Patel portfolio development notes
+
+Updated December 21, 2026. The current preview is on `development` and awaits Krish’s approval.
+
+## Working agreement
+
+- Work on [development](https://github.com/KrishPAdmin/Krish-Portfolio-Website/tree/development). Refresh the temporary VM preview for review. Only merge into `main` after Krish explicitly approves. Preserve the production domain in `CNAME`.
+- Use Krish Patel’s GitHub identity, `KrishPAdmin`, for the author, committer and authenticated push. Check `gh auth status`, `git var GIT_AUTHOR_IDENT` and `git var GIT_COMMITTER_IDENT`. Keep credentials and private infrastructure details out of the repository.
+- Preserve the dark geometric background, LimeK watermark, neon green accent (`#20fd14`), portrait, centered intro, social sidebar and translucent panels. Krish prefers typography and component improvements within that design. The earlier white and blue layout was rejected.
+- Update this handoff when the design, review status or preview workflow changes.
+
+## Design history and current behavior
+
+| Area | Implementation |
+| --- | --- |
+| Typography | Manrope is hosted locally with its license in `fonts/LICENSE`. |
+| About me | Krish selected the second design. The merged section pairs the first option’s photo, name and AMD role with the second option’s timeline and dropdowns. Six groups contain 57 entries including awards. The previous `#about-2` link goes to `#about`. |
+| Scrollbar | A floating green handle shows progress on desktop. Hover or focus to reveal shortcuts. Click for an instant jump. Tab reaches the links and Escape dismisses them. Touch devices retain native scrolling. |
+| Mobile menu | A hamburger opens a modal with the active section highlighted. Co-op, Notes, Servers and Contact lead to the existing sites. Close with the button, Escape or the backdrop. |
+| Latest on GitHub | The carousel advances one repository at a time. It supports arrow buttons, keyboard controls and touch scrolling. The direct GitHub link remains available independently of the API. |
+| My projects | Six rows keep the image on the left and text on the right. Narrow screens stack them. Select a photo or screenshot to enlarge it and press Escape to return. |
+| Footer | The profile and direct email link sit beside labeled LinkedIn, GitHub, YouTube, Instagram, Discord and Contact links. The year updates automatically. Back to top returns to the intro. |
+
+## File map
+
+| File | Responsibility |
+| --- | --- |
+| `index.html` | Page content, section links, timeline, skill groups, projects, dialogs and footer |
+| `css/base.css` | Font, theme, background, shared components, intro, social links and footer |
+| `css/navigation.css` | Header, mobile menu, scrollbar and section picker |
+| `css/sections.css` | About, skills, repository cards, project rows, image viewer and responsive layouts |
+| `js/navigation.js` | Active section, jumps, progress, mobile dialog and footer year |
+| `js/github.js` | Public GitHub data, cache, fallback and carousel controls |
+| `js/projects.js` | Image viewer and captions |
+| `pics/`, `svg/`, `fonts/` | Local media, background and font assets |
+
+Edit the internal links in `#mobileMenu .sections` to update both the phone menu and the desktop picker. The picker clones this list at startup. Keep each link’s fragment aligned with its target ID. The desktop header also has its own links.
+
+The GitHub feed requests the 100 most recently updated public repositories for KrishPAdmin, skips archived repositories and forks, and shows up to ten. It uses no API token. A successful response is cached locally for 15 minutes. If refresh fails, the page labels saved results or offers a direct GitHub link when no cache exists.
+
+## Preview workflow
+
+This is a static site with JavaScript modules. Serve it over HTTP or HTTPS. No package installation or build is required.
+
+The review VM uses a temporary Nginx container called `krish-portfolio-preview`. The document root is a separate, read-only mount. From the checkout on that VM, inspect the mount and copy changed runtime files into the existing staging directory.
+
+```sh
+docker inspect krish-portfolio-preview --format '{{range .Mounts}}{{.Source}} -> {{.Destination}}{{end}}'
+for file in index.html css/*.css js/*.js; do
+  install -Dm644 "$file" "../portfolio-preview/$file"
+done
+```
+
+When adding assets, copy each referenced file to the same relative path under the preview directory. Keep the Git checkout and development notes outside that directory.
+
+For an independent localhost preview from the project root, use a fresh temporary directory.
+
+```sh
+preview_dir="$(mktemp -d)"
+cp -R index.html css js fonts pics svg "$preview_dir/"
+python3 -m http.server 8000 --bind 127.0.0.1 --directory "$preview_dir"
+```
+
+Open [the local preview](http://127.0.0.1:8000/). Stop it with Ctrl+C. The VM preview runs separately.
+
+## Review checklist
+
+- Check 320, 390, 768, 1025 and 1366 pixel widths. Confirm the local font, background, watermark, social icons and images load.
+- Try all five section jumps, drag the handle, tab through the picker and press Escape. Test the phone menu with touch and keyboard.
+- Confirm the single profile, timeline, dropdowns and total of 57 entries. Test both carousel directions and simulate an API failure with and without saved results.
+- Open all six images and close them. Check the footer links, email destination and Back to top.
+- Check external destinations before release. Devpost presented a browser challenge during automated verification. The original MakeUofT link is preserved.
+- Run `git diff --check` and compare staged runtime files with the VM preview. After pushing, verify the commit author and committer on GitHub. Keep `main` unchanged while review is pending.
