@@ -127,10 +127,13 @@ const headingObserver = new IntersectionObserver(entries => {
   }
 }, {rootMargin: '-90px 0px 0px'});
 const headings = document.querySelectorAll(
-  'main h1, main h2:not(.heading-sec), main .heading-sec__main, ' +
-  'main h3:not(.profile h3, #githubRepoList h3), .notes__formula-label'
+  'main h1, main h2:not(.heading-sec), main .heading-sec__main'
 );
 for (const heading of headings) {
+  // Sample once per heading so each sweep retains its phase on re-entry.
+  const duration = 5 + Math.random() * 2;
+  heading.style.setProperty('--sweep-time', duration + 's');
+  heading.style.setProperty('--sweep-delay', -Math.random() * duration * 2 + 's');
   heading.classList.add('title-signal');
   headingObserver.observe(heading);
 }

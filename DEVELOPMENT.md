@@ -89,8 +89,8 @@ Chakra Petch Bold (Fontsource 5.3.1) is used for headings, navigation and button
 
 Wait for Krish to approve the rendered changes before capturing any landing pages. The planned captures use a 2560 × 1440 browser viewport at 1× scale. Refresh the linked site previews in the main portfolio and Server Uses only after that review.
 
-The bottom-right K uses the original LimeK asset and three outline paths in one 510 × 510 SVG. The green pulse follows each stroke in turn. The footer motion control pauses both the K and the circuit traces. Reduced motion keeps the watermark static.
+The bottom-right K uses the original LimeK asset and one continuous outer path in one 510 × 510 SVG. The pulse travels around the outside of the K. The circuit layer reserves this corner at all screen sizes. The footer motion control pauses both the K and the circuit traces. Reduced motion keeps the watermark static.
 
 ## Navigation and heading motion
 
-Home, About Me and Projects lead the desktop navigation. The mobile menu places Projects immediately after About Me. The scrollbar picker follows the page’s reading order. Visible headings have a moving green underline. The footer animation control pauses it along with the circuit and watermark, and reduced motion leaves the rule static. Keep the bottom-right corner clear for the K.
+Home, About Me and Projects lead the desktop navigation. The mobile menu places Projects immediately after About Me. The scrollbar picker follows the page’s reading order. Only page titles and second-level section headings have a fine moving underline. Each gets its own randomized starting phase and speed when the page loads. The footer animation control pauses it along with the circuit and watermark, and reduced motion leaves the rule static. Keep the bottom-right corner clear for the K.
