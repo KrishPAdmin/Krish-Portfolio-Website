@@ -37,7 +37,15 @@ const menu = document.querySelector('#mobileMenu');
 const toggle = document.querySelector('[aria-controls="mobileMenu"]');
 const picker = rail.querySelector('.section-picker');
 const sections = menu.querySelector('.sections');
-picker.append(sections.cloneNode(true));
+// The phone menu groups About Me and Projects. The scroll picker follows document order.
+const sectionList = sections.cloneNode(true);
+const sectionLinks = Array.from(sectionList.querySelectorAll('a'));
+const targets = Array.from(document.querySelectorAll('main section[id], footer[id]'))
+  .filter(target => sectionLinks.some(link => link.hash === '#' + target.id));
+for (const target of targets) {
+  sectionList.append(sectionLinks.find(link => link.hash === '#' + target.id));
+}
+picker.append(sectionList);
 
 toggle.addEventListener('click', () => {
   menu.showModal();
@@ -49,7 +57,6 @@ menu.addEventListener('click', event => {
 });
 matchMedia('(max-width: 64em)').addEventListener('change', () => menu.close());
 
-const targets = Array.from(sections.querySelectorAll('a'), link => document.querySelector(link.hash));
 const shortcuts = document.querySelectorAll('.sections a');
 const headerSections = document.querySelectorAll('.header__link[href^="#"]');
 let currentSection;
@@ -99,7 +106,7 @@ const motionButton = document.querySelector('.motion-control');
 const circuit = document.querySelector('.circuit');
 function setMotionPaused(paused) {
   circuit.classList.toggle('paused', paused);
-  motionButton.textContent = paused ? 'Resume background' : 'Pause background';
+  motionButton.textContent = paused ? 'Resume animations' : 'Pause animations';
 }
 try {
   setMotionPaused(localStorage.getItem('background-paused') === 'true');
@@ -112,3 +119,18 @@ motionButton.addEventListener('click', () => {
     localStorage.setItem('background-paused', String(paused));
   } catch { /* Keep the preference for this page only. */ }
 });
+
+// Observe the title text itself so a subtitle never sits above the light.
+const headingObserver = new IntersectionObserver(entries => {
+  for (const entry of entries) {
+    entry.target.classList.toggle('in-view', entry.isIntersecting);
+  }
+}, {rootMargin: '-90px 0px 0px'});
+const headings = document.querySelectorAll(
+  'main h1, main h2:not(.heading-sec), main .heading-sec__main, ' +
+  'main h3:not(.profile h3, #githubRepoList h3), .notes__formula-label'
+);
+for (const heading of headings) {
+  heading.classList.add('title-signal');
+  headingObserver.observe(heading);
+}

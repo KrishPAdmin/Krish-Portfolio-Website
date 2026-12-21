@@ -234,7 +234,7 @@ html:has(#mobileMenu[open]) { overflow: hidden }
 .header__logo-sub, .header__link { white-space: nowrap }
 @media (min-width: 64.01em) and (max-width: 73em) {
   .header__content { padding-inline: 2rem }
-  .header__link { font-size: 1.35rem; padding-inline: .95rem }
+  .header__link { font-size: 1.35rem; padding-inline: .7rem }
   .header__logo-img-cont { width: 5.6rem; height: 5.6rem }
 }
 .header__logo-sub small { display: none }

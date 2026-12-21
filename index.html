@@ -27,16 +27,19 @@
         <path id="trace-a" pathLength="100" d="M-20 334 H82 L136 280 V214 L185 165 H386 L455 96 V-20" />
         <path id="trace-b" pathLength="100" d="M1620 585 H1524 L1456 517 V297 L1386 227 H1244 L1140 123 V-20" />
         <path id="trace-c" pathLength="100" d="M365 920 V822 L306 763 H215 L136 684 V605 L89 558 H-20" />
-        <path id="trace-d" pathLength="100" d="M1620 636 H1516 L1430 722 H1250 L1164 808 H1034 L922 920" />
       </defs>
       <g class="traces">
-        <use href="#trace-a" /><use href="#trace-b" /><use href="#trace-c" /><use href="#trace-d" />
-        <path d="M0 352 H88 L154 286 V220 L191 183 H287 M1600 567 H1530 L1474 511 V291 L1392 209 H1315 M0 576 H83 L118 611 V690 L209 781 H256 M1600 654 H1522 L1436 740 H1334" />
-        <circle cx="291" cy="183" r="4" /><circle cx="1311" cy="209" r="4" />
-        <circle cx="260" cy="781" r="4" /><circle cx="1330" cy="740" r="4" />
+        <use href="#trace-a" /><use href="#trace-b" /><use href="#trace-c" />
+        <path d="M0 352 H88 L154 286 V220 L191 183 H287 M0 576 H83 L118 611 V690 L209 781 H256" />
+        <g class="right-branch">
+          <path d="M1600 567 H1530 L1474 511 V291 L1392 209 H1315" />
+          <circle cx="1311" cy="209" r="4" />
+        </g>
+        <circle cx="291" cy="183" r="4" />
+        <circle cx="260" cy="781" r="4" />
       </g>
       <g class="signals">
-        <use href="#trace-a" /><use href="#trace-b" /><use href="#trace-c" /><use href="#trace-d" />
+        <use href="#trace-a" /><use href="#trace-b" /><use href="#trace-c" />
       </g>
     </svg>
     <svg class="k-signal" viewBox="0 0 510 510" aria-hidden="true" focusable="false">
@@ -65,12 +68,12 @@
         <nav class="header__main" aria-label="Main">
           <ul class="header__links">
             <li><a class="header__link" href="#home" aria-current="page">Home</a></li>
-            <li><a class="header__link" href="#about">About</a></li>
+            <li><a class="header__link" href="#about">About Me</a></li>
+            <li><a class="header__link" href="#projects">Projects</a></li>
             <li><a class="header__link" href="https://co-op.krishadmin.com">Co-op</a></li>
             <li><a class="header__link" href="https://notes.krishadmin.com">Notes</a></li>
             <li><a class="header__link" href="https://tutor.krishadmin.com">Tutoring</a></li>
             <li><a class="header__link" href="https://server.krishadmin.com">Servers</a></li>
-            <li><a class="header__link" href="#projects">Projects</a></li>
             <li><a class="header__link" href="https://contact.krishadmin.com">Contact</a></li>
           </ul>
 
@@ -98,9 +101,9 @@
       </form>
       <nav class="sections" aria-label="On this page">
         <a href="#home">Home</a>
-        <a href="#about">About me</a>
+        <a href="#about">About Me</a>
+        <a href="#projects">Projects</a>
         <a href="#github-projects">Latest on GitHub</a>
-        <a href="#projects">My projects</a>
         <a href="#contact">Social &amp; email</a>
       </nav>
       <nav class="sites" aria-label="Other sites">

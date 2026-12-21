@@ -189,19 +189,6 @@ a:focus-visible, button:focus-visible {
   color: #fff;
 }
 
-.heading-sec__main::after,
-.heading-sec__mainAbout::after {
-  content: "";
-  position: absolute;
-  top: calc(100% + 1.5rem);
-  height: 5px;
-  width: 3rem;
-  background: var(--accent);
-  left: 50%;
-  transform: translateX(-50%);
-  border-radius: 999px;
-}
-
 .heading-sec__sub {
   display: block;
   text-align: center;
@@ -404,6 +391,10 @@ h1, h2, h3, h4, .heading-primary, .header__logo-sub, .header__link, .btn, .notes
 }
 .circuit path { vector-effect: non-scaling-stroke }
 .circuit .traces { opacity: .13 }
+/* Keep the upper-right paths clear of the K in shallow browser windows. */
+@media (min-aspect-ratio: 2/1), (max-height: 34em) {
+  .circuit :is(use[href="#trace-b"], .right-branch) { transform: scaleY(.64) }
+}
 .circuit .signals {
   stroke-width: 2;
   stroke-dasharray: 4 96;
@@ -425,7 +416,6 @@ h1, h2, h3, h4, .heading-primary, .header__logo-sub, .header__link, .btn, .notes
   .signals use { animation: transmit 14s linear infinite }
   .signals use:nth-child(2) { animation-duration: 18s; animation-delay: -6s }
   .signals use:nth-child(3) { animation-duration: 16s; animation-delay: -10s }
-  .signals use:nth-child(4) { animation-duration: 20s; animation-delay: -4s }
   .circuit.paused use { animation-play-state: paused }
 }
 @media (max-width: 56.25em) {
@@ -434,4 +424,43 @@ h1, h2, h3, h4, .heading-primary, .header__logo-sub, .header__link, .btn, .notes
 }
 @media (prefers-reduced-motion: reduce), (forced-colors: active), print {
   .motion-control, .circuit { display: none }
+}
+
+/* A short pulse runs along the rule while the heading is in view. */
+.title-signal {
+  position: relative;
+  --rule: min(100%, 5em);
+  --start: 0%;
+  --offset: .65rem;
+}
+:is(h1, .heading-sec__main, .heading-sec__mainAbout, #notes > h2).title-signal {
+  --rule: min(86%, 8em);
+  --start: calc((100% - var(--rule)) / 2);
+  --offset: 1rem;
+}
+.title-signal::before, .title-signal::after {
+  content: "";
+  position: absolute;
+  left: var(--start);
+  top: calc(100% + var(--offset));
+  width: var(--rule);
+  height: 2px;
+  border-radius: 2px;
+  pointer-events: none;
+}
+.title-signal::before {
+  background: linear-gradient(90deg, transparent, #20fd1466 20% 80%, transparent);
+}
+.title-signal::after {
+  background: linear-gradient(90deg, transparent, var(--accent) 35%, #c3ffbc 50%, var(--accent) 65%, transparent)
+              50% 50% / 22% 100% no-repeat;
+  filter: drop-shadow(0 0 4px var(--accent));
+}
+@keyframes heading-pulse {
+  from { background-position-x: 0% }
+  to { background-position-x: 100% }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .title-signal.in-view::after { animation: heading-pulse 3.6s ease-in-out infinite alternate }
+  .circuit.paused ~ main .title-signal::after { animation-play-state: paused }
 }
