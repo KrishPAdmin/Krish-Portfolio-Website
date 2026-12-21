@@ -225,3 +225,32 @@ html:has(#image-viewer[open]) { overflow: hidden }
 @media (prefers-reduced-motion: reduce) {
   html:root { scroll-behavior: auto }
 }
+
+#discord-bot, #server-infrastructure { scroll-margin-top: calc(var(--headerH) + 2rem) }
+.bot-demo {
+  background: #101216;
+  border: 1px solid #ffffff24;
+  border-radius: 1.4rem;
+  padding: clamp(1.4rem, 2vw, 2.6rem);
+  font-size: 1.55rem;
+}
+.bot-heading, .bot-examples { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap }
+.bot-heading { border-bottom: 1px solid var(--glassBorder); padding-bottom: 1.6rem }
+.bot-heading span { margin-left: auto; font-size: 1.25rem; color: var(--textSoft) }
+.bot-examples { margin: 1.8rem 0; gap: .7rem }
+.bot-examples button {
+  border-radius: .9rem;
+  border: 1px solid var(--glassBorder);
+  padding: 1rem 1.3rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+  background: #ffffff08;
+  color: white;
+  cursor: pointer;
+}
+.bot-examples button[aria-pressed="true"] { background: #20fd1412; color: var(--accent); border-color: #20fd1466 }
+.bot-examples button:hover { border-color: var(--accent) }
+.bot-messages p { color: var(--textSoft); line-height: 1.6 }
+.bot-messages p + p { margin-top: 1.6rem }
+.bot-messages strong { display: block; color: white; margin-bottom: .3rem }
+.bot-messages p + p strong { color: var(--accent) }

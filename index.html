@@ -200,8 +200,13 @@
               <ol class="timeline">
                 <li>
                   <span>Today · AMD</span>
-                  <h4>Validating virtualized GPUs</h4>
-                  <p>My <a class="about-link" href="https://co-op.krishadmin.com">PEY co-op</a> at AMD led to my current work in virtualization validation. I automate Linux tests and document how to reproduce kernel and driver failures.</p>
+                  <h4>Full-time virtualization validation engineer</h4>
+                  <p>After my <a class="about-link" href="https://co-op.krishadmin.com">PEY co-op</a>, I stayed with the same GPU virtualization team at AMD as a full-time engineer. I’ve taken on more responsibility for test automation and debugging. I write Linux tests, trace failures through kernel and driver logs, and document how to reproduce them.</p>
+                </li>
+                <li>
+                  <span>June 2026 · TMU</span>
+                  <h4>Graduated in Computer Engineering</h4>
+                  <p>I completed my Computer Engineering degree at TMU. Alongside my coursework, I built autonomous aircraft with TMAV and gained hands-on experience through my co-op at AMD.</p>
                 </li>
                 <li>
                   <span>2025 · TMU</span>
@@ -238,9 +243,15 @@
                       <li>PHP</li>
                     </ul>
                   </details>
-                  <details>
-                    <summary>Server Infrastructure <small>14</small></summary>
+                  <details id="server-infrastructure">
+                    <summary>Server Infrastructure <small>20</small></summary>
                     <ul>
+                      <li>Local AI inference (Ollama)</li>
+                      <li>Open WebUI</li>
+                      <li>AI agent orchestration (Hermes)</li>
+                      <li>Model Context Protocol (MCP)</li>
+                      <li>Task tracking (Paperclip)</li>
+                      <li>Discord bot integration</li>
                       <li>Clusters (Proxmox)</li>
                       <li>Docker Swarm</li>
                       <li>Kubernetes</li>
@@ -352,6 +363,40 @@
           </h2>
 
           <div class="projects__content">
+            <article id="discord-bot" class="projects__row glass-panel">
+              <div class="bot-demo" role="group" aria-label="Sample Discord conversations">
+                <div class="bot-heading">
+                  <img src="./pics/Icon-Discord.png" width="24" height="24" alt="" />
+                  <strong>KrishAdmin HQ</strong>
+                  <span>Example</span>
+                </div>
+                <div class="bot-examples" role="group" aria-label="Choose a conversation">
+                  <button type="button" aria-pressed="true">Lab health</button>
+                  <button type="button" aria-pressed="false">Backups</button>
+                  <button type="button" aria-pressed="false">Code review</button>
+                </div>
+                <div class="bot-messages" aria-live="polite">
+                  <div>
+                    <p><strong>Krish</strong>What changed in the lab overnight?</p>
+                    <p><strong>HQ Bot</strong>One service restarted twice. It’s responding again, but its logs show a timeout before each restart.</p>
+                  </div>
+                  <div hidden>
+                    <p><strong>Krish</strong>Did last night’s backup finish?</p>
+                    <p><strong>HQ Bot</strong>The backup finished. The file count matches the report, but a restore test is still pending.</p>
+                  </div>
+                  <div hidden>
+                    <p><strong>Krish</strong>Can you review my health check script?</p>
+                    <p><strong>HQ Bot</strong>The request waits indefinitely if the service stops responding. Add a timeout and test it with a slow response.</p>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <p class="projects__meta">Local AI <span>· Home lab</span></p>
+                <h3>KrishAdmin HQ Discord bot</h3>
+                <p class="project-description">I built a Discord bot so I can ask what changed in my home lab without opening several dashboards. It uses local AI to summarize service alerts and backup reports. I can also attach a script and ask a specialist agent to review it.</p>
+                <a class="btn btn--med btn--theme" href="#server-infrastructure">Explore the stack <span aria-hidden="true">↑</span></a>
+              </div>
+            </article>
             <article class="projects__row glass-panel">
               <button class="project-image" type="button" aria-label="Enlarge image for Wearable transcription" aria-haspopup="dialog">
                 <img src="./pics/MakeUoft_Group_Photo.png" alt="The MakeUofT team with our prototype" width="955" height="763" loading="lazy" decoding="async" />

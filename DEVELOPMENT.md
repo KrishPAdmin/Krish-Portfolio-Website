@@ -14,12 +14,19 @@ Updated December 21, 2026. The current preview is on `development` and awaits Kr
 | Area | Implementation |
 | --- | --- |
 | Typography | Manrope is hosted locally with its license in `fonts/LICENSE`. |
-| About me | Krish selected the second design. The merged section pairs the first option’s photo, name and AMD role with the second option’s timeline and dropdowns. Six groups contain 57 entries including awards. The previous `#about-2` link goes to `#about`. |
+| About me | Krish selected the second design. The merged section pairs the first option’s photo, name and AMD role with the second option’s timeline and dropdowns. Six groups contain 63 entries including awards. The previous `#about-2` link goes to `#about`. |
 | Scrollbar | A floating green handle shows progress on desktop. Hover or focus to reveal shortcuts. Click for an instant jump. Tab reaches the links and Escape dismisses them. Touch devices retain native scrolling. |
 | Mobile menu | A hamburger opens a modal with the active section highlighted. Co-op, Notes, Servers and Contact lead to the existing sites. Close with the button, Escape or the backdrop. |
 | Latest on GitHub | The carousel advances one repository at a time. It supports arrow buttons, keyboard controls and touch scrolling. The direct GitHub link remains available independently of the API. |
-| My projects | Six rows keep the image on the left and text on the right. Narrow screens stack them. Select a photo or screenshot to enlarge it and press Escape to return. |
+| My projects | Seven rows keep the visual on the left and text on the right. Narrow screens stack them. Select a photo or screenshot to enlarge it and press Escape to return. |
 | Footer | The profile and direct email link sit beside labeled LinkedIn, GitHub, YouTube, Instagram, Discord and Contact links. The year updates automatically. Back to top returns to the intro. |
+
+## Latest profile and local AI updates
+
+- Use TMU throughout the site. The timeline records a June 2026 Computer Engineering graduation and the transition from a PEY co-op to full-time work on the same AMD team, with increased responsibility for automation and debugging.
+- Server Infrastructure includes local AI inference, Open WebUI, Hermes, MCP, Paperclip and Discord integration. Keep public descriptions at the software level. Omit private infrastructure details.
+- The first project, `#discord-bot`, shows three illustrative conversations. They are written examples with no connection to Discord, live lab data or private endpoints. “Explore the stack” opens the Server Infrastructure dropdown.
+- Test all three examples, the dropdown link and the six project image dialogs.
 
 ## File map
 
@@ -31,7 +38,7 @@ Updated December 21, 2026. The current preview is on `development` and awaits Kr
 | `css/sections.css` | About, skills, repository cards, project rows, image viewer and responsive layouts |
 | `js/navigation.js` | Active section, jumps, progress, mobile dialog and footer year |
 | `js/github.js` | Public GitHub data, cache, fallback and carousel controls |
-| `js/projects.js` | Image viewer and captions |
+| `js/projects.js` | Bot examples, infrastructure link, image viewer and captions |
 | `pics/`, `svg/`, `fonts/` | Local media, background and font assets |
 
 Edit the internal links in `#mobileMenu .sections` to update both the phone menu and the desktop picker. The picker clones this list at startup. Keep each link’s fragment aligned with its target ID. The desktop header also has its own links.
@@ -67,7 +74,7 @@ Open [the local preview](http://127.0.0.1:8000/). Stop it with Ctrl+C. The VM pr
 
 - Check 320, 390, 768, 1025 and 1366 pixel widths. Confirm the local font, background, watermark, social icons and images load.
 - Try all five section jumps, drag the handle, tab through the picker and press Escape. Test the phone menu with touch and keyboard.
-- Confirm the single profile, timeline, dropdowns and total of 57 entries. Test both carousel directions and simulate an API failure with and without saved results.
+- Confirm the single profile, timeline, dropdowns and total of 63 entries. Test both carousel directions and simulate an API failure with and without saved results.
 - Open all six images and close them. Check the footer links, email destination and Back to top.
 - Check external destinations before release. Devpost presented a browser challenge during automated verification. The original MakeUofT link is preserved.
 - Run `git diff --check` and compare staged runtime files with the VM preview. After pushing, verify the commit author and committer on GitHub. Keep `main` unchanged while review is pending.
