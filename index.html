@@ -14,7 +14,9 @@
     <link rel="stylesheet" href="./css/base.css" />
     <link rel="stylesheet" href="./css/navigation.css" />
     <link rel="stylesheet" href="./css/sections.css" />
+    <link rel="stylesheet" href="./css/viewer.css" />
     <script type="module" src="./js/navigation.js"></script>
+    <script type="module" src="./js/viewer.js"></script>
     <script type="module" src="./js/github.js"></script>
     <script type="module" src="./js/projects.js"></script>
   </head>
@@ -421,7 +423,7 @@
               </div>
             </article>
             <article class="projects__row glass-panel">
-              <button class="project-image" type="button" aria-label="Enlarge image for Wearable transcription" aria-haspopup="dialog">
+              <button class="project-image" type="button" aria-controls="image-viewer" aria-label="Enlarge image for Wearable transcription" aria-haspopup="dialog">
                 <img src="./pics/MakeUoft_Group_Photo.png" alt="The MakeUofT team with our prototype" width="955" height="763" loading="lazy" decoding="async" />
               </button>
               <div>
@@ -432,7 +434,7 @@
               </div>
             </article>
             <article class="projects__row glass-panel">
-              <button class="project-image" type="button" aria-label="Enlarge image for Autonomous flight with TMAV" aria-haspopup="dialog">
+              <button class="project-image" type="button" aria-controls="image-viewer" aria-label="Enlarge image for Autonomous flight with TMAV" aria-haspopup="dialog">
                 <img src="./pics/TMAV-Alma-2023-Group-Pic.png" alt="Toronto Metropolitan Aerial Vehicles team at the AEAC competition" width="1852" height="1092" loading="lazy" decoding="async" />
               </button>
               <div>
@@ -443,9 +445,16 @@
               </div>
             </article>
             <article class="projects__row glass-panel">
-              <button class="project-image" type="button" aria-label="Enlarge image for Home servers" aria-haspopup="dialog">
-                <img src="./pics/Server-Portfolio-UI.png" alt="My server dashboard" width="3024" height="1718" loading="lazy" decoding="async" />
-              </button>
+              <div class="site-preview">
+                <a href="https://server.krishadmin.com" target="_blank" rel="noopener noreferrer">
+                  <img src="./pics/Server-Portfolio-UI.png" alt="Visit Home servers at server.krishadmin.com" width="2560" height="1440" loading="lazy" decoding="async" />
+                </a>
+                <button type="button" aria-label="Enlarge screenshot of Home servers" aria-haspopup="dialog" aria-controls="image-viewer">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                    <path d="M9 4H4v5M15 4h5v5M4 15v5h5M20 15v5h-5" />
+                  </svg>
+                </button>
+              </div>
               <div>
                 <p class="projects__meta">Infrastructure <span>· Since September 2021</span></p>
                 <h3>Home servers</h3>
@@ -454,36 +463,111 @@
               </div>
             </article>
             <article class="projects__row glass-panel">
-              <button class="project-image" type="button" aria-label="Enlarge image for Engineering notes" aria-haspopup="dialog">
-                <img src="./pics/Notes-Website-UI.png" alt="The engineering notes website" width="3024" height="1718" loading="lazy" decoding="async" />
-              </button>
-              <div>
-                <p class="projects__meta">Education <span>· Since October 2022</span></p>
-                <h3>Engineering notes</h3>
-                <p class="project-description">I built a website to give fellow computer engineering students one place to find course notes throughout their degree.</p>
-                <a href="https://notes.krishadmin.com" class="btn btn--med btn--theme" target="_blank" rel="noopener noreferrer">Browse notes <span aria-hidden="true">↗</span></a>
+              <div class="site-preview">
+                <a href="https://krishadmin.com" target="_blank" rel="noopener noreferrer">
+                  <img src="./pics/Portfolio-UI.png" alt="Visit Personal portfolio at krishadmin.com" width="2560" height="1440" loading="lazy" decoding="async" />
+                </a>
+                <button type="button" aria-label="Enlarge screenshot of Personal portfolio" aria-haspopup="dialog" aria-controls="image-viewer">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                    <path d="M9 4H4v5M15 4h5v5M4 15v5h5M20 15v5h-5" />
+                  </svg>
+                </button>
               </div>
-            </article>
-            <article class="projects__row glass-panel">
-              <button class="project-image" type="button" aria-label="Enlarge image for Gooselator" aria-haspopup="dialog">
-                <img src="./pics/Gooselator-UI.png" alt="Gooselator translation interface" width="3024" height="1718" loading="lazy" decoding="async" />
-              </button>
-              <div>
-                <p class="projects__meta">Ryerson Engineering Competition <span>· 2021</span></p>
-                <h3>Gooselator</h3>
-                <p class="project-description">For my first engineering competition, our team of four built a tool to translate between English and Indigenous languages. We earned third place.</p>
-                <a href="https://gooselator.krishadmin.com" class="btn btn--med btn--theme" target="_blank" rel="noopener noreferrer">Open Gooselator <span aria-hidden="true">↗</span></a>
-              </div>
-            </article>
-            <article class="projects__row glass-panel">
-              <button class="project-image" type="button" aria-label="Enlarge image for Personal portfolio" aria-haspopup="dialog">
-                <img src="./pics/Portfolio-UI.png" alt="An earlier design of my portfolio" width="3024" height="1718" loading="lazy" decoding="async" />
-              </button>
               <div>
                 <p class="projects__meta">Web development <span>· HTML · CSS · JavaScript</span></p>
                 <h3>Personal portfolio</h3>
                 <p class="project-description">I built this site to bring my projects, engineering background and home lab together. The GitHub carousel uses the public API to show the repositories I’ve updated most recently.</p>
                 <a href="https://krishadmin.com" class="btn btn--med btn--theme" target="_blank" rel="noopener noreferrer">Visit portfolio <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="projects__row glass-panel">
+              <div class="site-preview">
+                <a href="https://notes.krishadmin.com" target="_blank" rel="noopener noreferrer">
+                  <img src="./pics/Notes-Website-UI.png" alt="Visit Engineering notes at notes.krishadmin.com" width="2560" height="1440" loading="lazy" decoding="async" />
+                </a>
+                <button type="button" aria-label="Enlarge screenshot of Engineering notes" aria-haspopup="dialog" aria-controls="image-viewer">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                    <path d="M9 4H4v5M15 4h5v5M4 15v5h5M20 15v5h-5" />
+                  </svg>
+                </button>
+              </div>
+              <div>
+                <p class="projects__meta">Education <span>· Since October 2022</span></p>
+                <h3>Engineering notes</h3>
+                <p class="project-description">I built a searchable library for four years of computer engineering at TMU. Students can filter courses by year, find notes by course code and open my exam formula sheets.</p>
+                <a href="https://notes.krishadmin.com" class="btn btn--med btn--theme" target="_blank" rel="noopener noreferrer">Browse notes <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="projects__row glass-panel">
+              <div class="site-preview">
+                <a href="https://tutor.krishadmin.com" target="_blank" rel="noopener noreferrer">
+                  <img src="./pics/Tutoring-Website-UI.png" alt="Visit Tutoring at tutor.krishadmin.com" width="2560" height="1440" loading="lazy" decoding="async" />
+                </a>
+                <button type="button" aria-label="Enlarge screenshot of Tutoring" aria-haspopup="dialog" aria-controls="image-viewer">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                    <path d="M9 4H4v5M15 4h5v5M4 15v5h5M20 15v5h-5" />
+                  </svg>
+                </button>
+              </div>
+              <div>
+                <p class="projects__meta">Education <span>· Student support</span></p>
+                <h3>Tutoring</h3>
+                <p class="project-description">I put my tutoring subjects, grade levels and hourly rates in one place so students and families can plan a session. The page also gives students access to my engineering notes.</p>
+                <a href="https://tutor.krishadmin.com" class="btn btn--med btn--theme" target="_blank" rel="noopener noreferrer">View tutoring <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="projects__row glass-panel">
+              <div class="site-preview">
+                <a href="https://co-op.krishadmin.com" target="_blank" rel="noopener noreferrer">
+                  <img src="./pics/Co-op-Website-UI.png" alt="Visit Co-op and new-grad guide at co-op.krishadmin.com" width="2560" height="1440" loading="lazy" decoding="async" />
+                </a>
+                <button type="button" aria-label="Enlarge screenshot of Co-op and new-grad guide" aria-haspopup="dialog" aria-controls="image-viewer">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                    <path d="M9 4H4v5M15 4h5v5M4 15v5h5M20 15v5h-5" />
+                  </svg>
+                </button>
+              </div>
+              <div>
+                <p class="projects__meta">Careers <span>· Engineering</span></p>
+                <h3>Co-op and new-grad guide</h3>
+                <p class="project-description">I shared the résumé I used for my AMD co-op, along with a PDF guide to applications, cover letters and interview preparation for engineering students and new graduates.</p>
+                <a href="https://co-op.krishadmin.com" class="btn btn--med btn--theme" target="_blank" rel="noopener noreferrer">Read the guide <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="projects__row glass-panel">
+              <div class="site-preview">
+                <a href="https://contact.krishadmin.com" target="_blank" rel="noopener noreferrer">
+                  <img src="./pics/Contact-Me-Website-UI.png" alt="Visit Contact at contact.krishadmin.com" width="2560" height="1440" loading="lazy" decoding="async" />
+                </a>
+                <button type="button" aria-label="Enlarge screenshot of Contact" aria-haspopup="dialog" aria-controls="image-viewer">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                    <path d="M9 4H4v5M15 4h5v5M4 15v5h5M20 15v5h-5" />
+                  </svg>
+                </button>
+              </div>
+              <div>
+                <p class="projects__meta">Web development <span>· Communication</span></p>
+                <h3>Contact</h3>
+                <p class="project-description">I built a contact form for project questions and tutoring requests. Students can also reach me directly by email or Discord and find links to the resources they need.</p>
+                <a href="https://contact.krishadmin.com" class="btn btn--med btn--theme" target="_blank" rel="noopener noreferrer">Get in touch <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="projects__row glass-panel">
+              <div class="site-preview">
+                <a href="https://gooselator.krishadmin.com" target="_blank" rel="noopener noreferrer">
+                  <img src="./pics/Gooselator-UI.png" alt="Visit Gooselator at gooselator.krishadmin.com" width="2560" height="1440" loading="lazy" decoding="async" />
+                </a>
+                <button type="button" aria-label="Enlarge screenshot of Gooselator" aria-haspopup="dialog" aria-controls="image-viewer">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                    <path d="M9 4H4v5M15 4h5v5M4 15v5h5M20 15v5h-5" />
+                  </svg>
+                </button>
+              </div>
+              <div>
+                <p class="projects__meta">Ryerson Engineering Competition <span>· 2021</span></p>
+                <h3>Gooselator</h3>
+                <p class="project-description">For my first engineering competition, our team of four built a tool to translate between English and Indigenous languages. We earned third place.</p>
+                <a href="https://gooselator.krishadmin.com" class="btn btn--med btn--theme" target="_blank" rel="noopener noreferrer">Open Gooselator <span aria-hidden="true">↗</span></a>
               </div>
             </article>
           </div>
