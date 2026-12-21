@@ -10,7 +10,7 @@
   --bg: #000;
   --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
   --radius: 10px;
-  --max: 120rem;
+  --content-width: 80%;
   --headerH: 9rem;
 
   --glassBg: rgba(12, 14, 16, 0.78);
@@ -92,7 +92,10 @@ a:focus-visible, button:focus-visible {
 }
 .skip-link:focus { left: 1.2rem; }
 
-.main-container { max-width: var(--max); margin: auto; width: 92%; }
+@media (max-width: 64em) {
+  :root { --content-width: 92% }
+}
+.main-container { margin: auto; width: var(--content-width) }
 .sec-pad { padding: 12rem 0; }
 @media only screen and (max-width: 56.25em) { .sec-pad { padding: 8rem 0; } }
 
@@ -107,12 +110,8 @@ a:focus-visible, button:focus-visible {
 
 .about__panel,
 .footer__panel {
-  max-width: 112rem;
   margin: 0 auto;
   padding: clamp(2.4rem, 3vw, 5.2rem);
-}
-@media (min-width: 56.25em) {
-  .about__panel { max-width: 118rem; }
 }
 
 .heading-primary {
@@ -256,7 +255,7 @@ a:focus-visible, button:focus-visible {
   object-fit: contain;
 }
 
-@media only screen and (max-width: 56.25em) { .site-socials { display: none; } }
+@media only screen and (max-width: 64em) { .site-socials { display: none; } }
 
 .home-hero {
   min-height: 100vh;
@@ -271,8 +270,8 @@ a:focus-visible, button:focus-visible {
 .home-hero__content {
   position: relative;
   z-index: 1;
-  max-width: min(105rem, calc(100% - 13rem));
-  width: 92%;
+  max-width: 105rem;
+  width: var(--content-width);
   text-align: center;
   padding: 6rem 0 8rem 0;
 }
@@ -299,7 +298,6 @@ a:focus-visible, button:focus-visible {
 }
 
 #contact { padding-bottom: 4rem }
-#contact .footer__panel { max-width: 118rem }
 .footer-content {
   display: grid;
   grid-template-columns: 1fr 1fr;

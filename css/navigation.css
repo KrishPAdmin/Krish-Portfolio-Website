@@ -46,7 +46,7 @@
 @media only screen and (max-width: 64em) { .header__links { display: none; } }
 
 .header__link {
-  padding: 1.3rem clamp(1rem, 1.4vw, 2.2rem);
+  padding: 1.3rem clamp(.85rem, 1.05vw, 1.8rem);
   display: inline-block;
   font-size: 1.45rem;
   color: var(--accent);
@@ -88,9 +88,8 @@
 }
 
 .page-scroll { display: none }
-@media (min-width: 64em) and (min-height: 32em) and (pointer: fine) and (forced-colors: none) {
+@media (min-width: 64.01em) and (min-height: 32em) and (pointer: fine) and (forced-colors: none) {
   html:has(.page-scroll:not([hidden])) { scrollbar-width: none }
-  body .main-container, body .footer__panel { width: min(92%, calc(100% - 13rem)) }
   .page-scroll {
     position: fixed;
     z-index: 900;
@@ -229,4 +228,22 @@ html:has(#mobileMenu[open]) { overflow: hidden }
     from { opacity: 0; transform: translateY(-1rem) }
   }
   .section-picker { transition: opacity .15s ease, visibility .15s }
+}
+
+.header__link[aria-current] { background: #20fd1414; box-shadow: inset 0 -2px var(--accent) }
+.header__logo-sub, .header__link { white-space: nowrap }
+@media (min-width: 64.01em) and (max-width: 73em) {
+  .header__content { padding-inline: 2rem }
+  .header__link { font-size: 1.35rem; padding-inline: .95rem }
+  .header__logo-img-cont { width: 5.6rem; height: 5.6rem }
+}
+.header__logo-sub small { display: none }
+@media (max-width: 64em) {
+  .header__logo-sub small {
+    display: block;
+    color: var(--textOnGlass);
+    font-size: 1.15rem;
+    letter-spacing: .12em;
+    font-weight: 650;
+  }
 }

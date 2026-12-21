@@ -72,7 +72,7 @@
 }
 .about__content > *, .projects__row > * { min-width: 0; overflow-wrap: anywhere }
 .github-strip { padding-top: clamp(6rem, 7vw, 10rem) }
-.github-strip__panel { max-width: 118rem; margin: auto; padding: clamp(2rem, 3vw, 4.4rem) }
+.github-strip__panel { padding: clamp(2rem, 3vw, 4.4rem) }
 .github-strip .heading-sec__sub, .projects .heading-sec__sub {
   color: var(--textSoft);
   font-size: clamp(1.6rem, 1.5vw, 1.9rem);
@@ -154,7 +154,7 @@
 #githubRepoList span:first-child { color: var(--accent); background: #20fd1412; border-radius: 2rem; padding: .3rem 1.2rem }
 .github-strip__footer, #repo-status:not(:empty) { margin-top: 2.4rem; font-size: 1.6rem; text-align: center }
 .projects .heading-sec__mb-bg { margin-bottom: 4.6rem }
-.projects__content { max-width: 118rem; margin: auto; display: grid; gap: 3.6rem }
+.projects__content { display: grid; gap: 3.6rem }
 .projects__row {
   display: grid;
   grid-template-columns: 1.45fr 1fr;

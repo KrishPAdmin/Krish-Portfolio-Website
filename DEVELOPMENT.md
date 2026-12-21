@@ -78,3 +78,7 @@ Open [the local preview](http://127.0.0.1:8000/). Stop it with Ctrl+C. The VM pr
 - Open all six images and close them. Check the footer links, email destination and Back to top.
 - Check external destinations before release. Devpost presented a browser challenge during automated verification. The original MakeUofT link is preserved.
 - Run `git diff --check` and compare staged runtime files with the VM preview. After pushing, verify the commit author and committer on GitHub. Keep `main` unchanged while review is pending.
+
+## Shared layout
+
+The six sites use 80% of the viewport for desktop content panels and footers. At 1024 CSS pixels and below they use 92%. Adjust `--content-width` in `css/base.css` consistently across sites. The desktop header highlights the current site and the compact header shows its name beneath Krish Patel.
