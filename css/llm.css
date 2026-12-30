@@ -1,0 +1,58 @@
+.lab { max-width: 140rem; padding: calc(var(--headerH) + clamp(4rem, 6vw, 10rem)) 0 6rem }
+.lab section { display: grid; grid-template-columns: 2fr 3fr; gap: clamp(3rem, 5vw, 9rem) }
+.lab section > * { min-width: 0 }
+#overview { grid-template-columns: 1fr 1fr; align-items: center; padding-bottom: clamp(5rem, 7vw, 12rem) }
+.intro { font-size: clamp(1.85rem, 1.55vw, 2.45rem); line-height: 1.6; color: var(--textSoft) }
+.back { display: inline-block; margin-bottom: 4rem; color: white; font-size: 1.55rem }
+.back:hover { color: var(--accent) }
+.kicker { color: var(--accent); font: 700 1.45rem var(--display); text-transform: uppercase; letter-spacing: .1em }
+.intro h1 { margin: 1.6rem 0 2.4rem; font-size: clamp(4.4rem, 5.2vw, 8.5rem); line-height: 1.05; letter-spacing: -.055em; color: #fff }
+.intro span { color: var(--accent) }
+.intro .btn { margin-top: 3rem }
+.demo { padding: clamp(2rem, 2.7vw, 4rem) }
+.demo figcaption { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; flex-wrap: wrap; font: 700 2.4rem var(--display) }
+.demo small { font: 500 1.35rem "Space Grotesk", sans-serif; color: var(--textSoft) }
+.demo fieldset { display: flex; flex-wrap: wrap; border: 0; margin: 2rem 0 2.8rem; gap: 1rem }
+.demo legend, .demo input { clip-path: inset(50%); height: 1px; width: 1px; overflow: hidden; position: absolute }
+.demo label { cursor: pointer; flex: 1 0 auto; border: 1px solid #ffffff42; border-radius: 8px; padding: 1rem; font-size: 1.45rem; font-weight: 600; text-align: center }
+.demo label:hover { border-color: var(--accent) }
+.demo label:has(:checked) { color: var(--accent); border-color: #20fd1466; background: #20fd1412 }
+.demo label:has(:focus-visible) { outline: 3px solid var(--accent); outline-offset: 3px }
+.examples { display: grid }
+.examples ol { grid-area: 1 / 1 }
+.demo:has(:checked) ol { visibility: hidden }
+.demo:has([value="0"]:checked) ol:first-child,
+.demo:has([value="1"]:checked) ol:nth-child(2),
+.demo:has([value="2"]:checked) ol:nth-child(3) { visibility: visible }
+.examples li { position: relative; padding-left: 3.2rem; font-size: clamp(1.55rem, 1.18vw, 1.9rem); color: var(--textOnGlass) }
+.examples li::before { content: ""; width: 1.2rem; height: 1.2rem; background: var(--accent); border-radius: 50%; position: absolute; left: 0; top: .55rem }
+.examples li:not(:last-child) { padding-bottom: 2.3rem }
+.examples li:not(:last-child)::after { content: ""; position: absolute; border-left: 1px dashed #20fd1490; left: .55rem; top: 1.9rem; bottom: -.2rem }
+.examples strong { display: block; font: 700 1.55rem var(--display); color: var(--accent); margin-bottom: .3rem }
+.lab article section { border-top: 1px solid #ffffff35; padding: clamp(4rem, 5vw, 8rem) 0 }
+.chapter h2 { margin: 1.4rem 0; font-size: clamp(3rem, 3vw, 5rem); line-height: 1.14; text-wrap: balance; letter-spacing: -.035em }
+.chapter time { font-size: 1.5rem; color: var(--textSoft) }
+.story { font-size: clamp(1.7rem, 1.35vw, 2.1rem); line-height: 1.75; color: #d8dcde; max-width: 66ch }
+.story > * + * { margin-top: 1.4em }
+.story h3 { color: white; font-size: 1.25em }
+.story li { list-style: decimal-leading-zero; margin: 0 0 1em 2.1em; padding-left: .6em }
+.story li::marker { color: var(--accent); font: 700 1em var(--display) }
+.story a { display: inline-block }
+#social { padding-bottom: 4rem }
+@media (max-width: 56.25em) {
+  .lab section, #overview { grid-template-columns: 1fr }
+  .lab { max-width: 70rem }
+  .demo fieldset { gap: .6rem }
+  .demo label { font-size: 1.3rem; padding: 1rem .6rem }
+  .chapter h2 { margin-bottom: 0 }
+  .chapter time { display: block; margin-top: 1rem }
+}
+body::before { filter: brightness(.66) }
+@media (max-width: 23em) {
+  .intro h1 { font-size: 11.7vw }
+}
+@supports not selector(:has(input)) {
+  .demo fieldset { display: none }
+  .examples { display: block }
+  .examples ol + ol { margin-top: 3rem }
+}

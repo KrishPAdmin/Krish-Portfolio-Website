@@ -253,3 +253,4 @@
   .bot-examples { grid-template-columns: 1fr 1fr }
   .bot-messages p { max-width: 100%; font-size: 1.45rem }
 }
+.bot-links { display: flex; align-items: center; flex-wrap: wrap; gap: 1.6rem 2.4rem; font-size: 1.5rem }

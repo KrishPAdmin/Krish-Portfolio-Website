@@ -13,5 +13,5 @@ const infrastructure = document.querySelector('#server-infrastructure');
 function openInfrastructure() {
   infrastructure.open = true;
 }
-document.querySelector('#discord-bot a').addEventListener('click', openInfrastructure);
+document.querySelector('#discord-bot a[href="#server-infrastructure"]').addEventListener('click', openInfrastructure);
 if (location.hash === '#server-infrastructure') openInfrastructure();
